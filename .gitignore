@@ -1,0 +1,19 @@
+# File máy tự sinh ra, không đưa lên GitHub
+.gradle/
+.kotlin/
+.idea/
+build/
+.cxx/
+.externalNativeBuild/
+captures/
+*.iml
+local.properties
+# File cài đặt và khóa ký ứng dụng
+*.apk
+*.aab
+*.jks
+*.keystore
+# File của Windows, macOS
+Thumbs.db
+desktop.ini
+.DS_Store

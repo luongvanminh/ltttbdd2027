@@ -1,0 +1,132 @@
+﻿NGUỒN HÌNH VÀ GIẤY PHÉP
+
+Tất cả 120 hình lấy từ Unsplash, theo giấy phép Unsplash: https://unsplash.com/license
+Được tải, dùng và sửa miễn phí, không bắt buộc ghi tên tác giả nhưng nên ghi.
+Không được gom hình để làm một trang chia sẻ ảnh tương tự Unsplash.
+Logo và tên thương hiệu thuộc về từng hãng, chỉ dùng để minh họa bài học. Giá và mô tả là dữ liệu mẫu.
+
+Mỗi dòng: tên file | tên sản phẩm trong bài | tác giả ảnh | trang ảnh
+
+A. ẢNH CHỤP ĐÚNG HÀNG CỦA HÃNG (75 hình)
+nike_01.jpg | Giày chạy bộ nam Nike Free đỏ | Ryan Waring | https://unsplash.com/photos/unpaired-red-nike-sneaker-164_6wVEHfI
+nike_02.jpg | Giày nữ Nike Air Force 1 Shadow pastel | Ryan Plomp | https://unsplash.com/photos/pastel-sneakers-on-geometric-surface-jvoZ-Aux9aw
+nike_03.jpg | Giày nam Nike Air Max 1 trắng cam | Luis Felipe Lins | https://unsplash.com/photos/white-and-orange-athletic-sneaker-LG88A2XgIXY
+nike_04.jpg | Giày nam Nike Air Force 1 trắng | Jeff Tumale | https://unsplash.com/photos/white-sneaker-on-athletic-clothing-SD9Jyl1xNQ4
+nike_05.jpg | Giày tập nam Nike SuperRep xanh neon | USAMA AKRAM | https://unsplash.com/photos/green-and-black-nike-athletic-shoe-kP6knT7tjn4
+nike_06.jpg | Áo hoodie nữ Nike đen | Project 290 | https://unsplash.com/photos/woman-in-black-hoodie-and-black-pants-sitting-on-concrete-stairs-pO9oWV7Adv8
+nike_07.jpg | Áo hoodie nam Nike đen | Alberto Martinez Lasheras | https://unsplash.com/photos/man-in-black-hoodie-under-blue-sky-during-daytime-iquNWmVtsVg
+nike_08.jpg | Áo thun nam Nike Air xanh nhạt | Ashkan Forouzani | https://unsplash.com/photos/man-in-white-nike-crew-neck-t-shirt-zZizuTAJ8HU
+nike_09.jpg | Áo khoác nam Nike trắng có mũ | Sven Kucinic | https://unsplash.com/photos/man-wearing-white-and-black-full-zip-nike-hoodie-standing-across-electric-cable-wires-ddh3uQWsLuE
+nike_10.jpg | Quần legging nữ Nike Pro đen | Margo Evardson | https://unsplash.com/photos/young-woman-in-black-athletic-wear-on-a-running-track-53kUkP2-LDg
+adidas_01.jpg | Giày nam Adidas Forum trắng xanh | Shyam Mishra | https://unsplash.com/photos/blue-and-white-nike-athletic-shoe-zuo1zb6mEcY
+adidas_02.jpg | Giày chạy bộ nam Adidas đen trắng | Xavier Cee | https://unsplash.com/photos/a-person-wearing-a-black-and-white-shoe-biQIK_Xrbxo
+adidas_03.jpg | Giày nữ Adidas Top Ten cổ cao trắng đen | Maddox Furlong | https://unsplash.com/photos/a-white-and-black-shoe-1IRnESiBIU4
+adidas_04.jpg | Giày Adidas Country trắng xanh đen | Chiara Guercio | https://unsplash.com/photos/a-pair-of-white-and-blue-adidas-sneakers-4zWjLgMD0rs
+adidas_05.jpg | Áo thun nam Adidas đỏ | Camilla Carvalho | https://unsplash.com/photos/man-wearing-red-and-white-adidas-crew-neck-t-shirt-Cgb4gMKRcMA
+adidas_06.jpg | Áo thun Adidas Originals trắng | Project 290 | https://unsplash.com/photos/woman-in-white-and-black-adidas-crew-neck-t-shirt-PTorAkUcYHg
+adidas_07.jpg | Áo thun nữ Adidas xanh nhạt | Idriss Orfeo | https://unsplash.com/photos/a-person-in-a-blue-shirt-kFyE5ZSLiTU
+adidas_08.jpg | Áo khoác nam Adidas ba sọc đỏ | Maxim Mushnikov | https://unsplash.com/photos/boy-in-red-hoodie-and-blue-pants-standing-on-blue-metal-bar-during-daytime-TfXwOZPfND4
+adidas_09.jpg | Bộ đồ thể thao nữ Adidas đen | Bryant Churckyno | https://unsplash.com/photos/running-girl-during-daytime-_1eBN9MzA_c
+adidas_10.jpg | Áo bóng đá nữ Adidas Manchester United đỏ | Koke Mayayo | https://unsplash.com/photos/woman-wearing-red-and-white-v-neck-top-kKaQJcolwN0
+puma_01.jpg | Giày nam Puma X-Ray trắng đỏ | Maria Fernanda Pissioli | https://unsplash.com/photos/a-pair-of-white-and-red-sneakers-on-a-white-surface-NRXeq7lmjaQ
+puma_02.jpg | Giày nữ Puma Rider trắng hồng | Hipkicks | https://unsplash.com/photos/white-and-black-nike-low-top-sneakers-8UqR0nmmZ-k
+puma_03.jpg | Giày nam Puma Suede xanh đen | Ian Bevis | https://unsplash.com/photos/pair-of-black-puma-suede-IJjfPInzmdk
+puma_04.jpg | Giày Puma Suede đỏ đô | Maria Fernanda Pissioli | https://unsplash.com/photos/red-and-white-nike-athletic-shoes-VOpBKo48lq0
+puma_05.jpg | Giày nữ Puma Mayze trắng | Maria Fernanda Pissioli | https://unsplash.com/photos/a-pair-of-white-and-black-sneakers-on-a-white-surface-i8OruGmFXtw
+puma_06.jpg | Giày nam Puma xanh đen đế vàng chanh | Zakaria Issaad | https://unsplash.com/photos/a-close-up-of-a-shoe-on-a-table-apTFmKnAePE
+puma_07.jpg | Giày nam Puma trắng nâu đỏ | Zakaria Issaad | https://unsplash.com/photos/a-white-and-red-sneaker-on-a-table-BGKYYeKkzNg
+puma_08.jpg | Giày nữ Puma Smash trắng | The DK Photography | https://unsplash.com/photos/white-and-black-nike-athletic-shoes-7Uwh8QXYdXQ
+puma_10.jpg | Giày nữ Puma đế dày đen hồng | Mana Akbarzadegan | https://unsplash.com/photos/black-and-white-nike-athletic-shoes-kLnlaZJ4SMA
+newbalance_01.jpg | Giày nam New Balance 997 xám bạc | Ervan M Wirawan | https://unsplash.com/photos/gray-and-white-nike-athletic-shoe-tgdgb6yb0Qo
+newbalance_02.jpg | Giày New Balance 2002R xanh ngọc | Nadya Nada | https://unsplash.com/photos/blue-and-red-nike-athletic-shoes-YMU2RNYjL0M
+newbalance_03.jpg | Giày nữ New Balance hồng | Maksim Larin | https://unsplash.com/photos/pinkgreyand-white-new-balance-sneaker-ezdrvzA1hZw
+newbalance_04.jpg | Giày nam New Balance 247 xanh rêu | @felirbe | https://unsplash.com/photos/olive-green-sneaker-with-white-sole-6zO5VKogoZE
+newbalance_05.jpg | Giày New Balance 327 xanh dương | Maria Fernanda Pissioli | https://unsplash.com/photos/a-pair-of-blue-and-white-sneakers-on-a-white-background-dO9DMlLSuxk
+newbalance_06.jpg | Giày chạy bộ nam New Balance trắng vàng | Barry A | https://unsplash.com/photos/a-close-up-of-a-white-and-yellow-shoe-QLYeO5C_k5c
+newbalance_07.jpg | Giày nam New Balance trắng cổ thấp | Jay Wennington | https://unsplash.com/photos/white-new-balance-sneaker-on-brown-textile-4aSf1J_vjA4
+newbalance_08.jpg | Giày nam New Balance đỏ đô | Benjamin Sow | https://unsplash.com/photos/person-wearing-pair-of-red-new-balance-low-top-sneakers-s5nV624t42U
+newbalance_09.jpg | Áo khoác nam New Balance đen | Jeka Demidov | https://unsplash.com/photos/man-in-black-and-white-adidas-jacket-lIAV813wgAQ
+newbalance_10.jpg | Giày nữ New Balance 990 xám tím | Raul De Los Santos | https://unsplash.com/photos/a-pair-of-shoes-on-a-pile-of-leaves-6tpdFZtbj0E
+reebok_01.jpg | Giày nam Reebok trắng | Artem Mihailov | https://unsplash.com/photos/a-pair-of-sneakers-flying-through-the-air-YELHnEE7m5A
+reebok_02.jpg | Giày Reebok Club C trắng đế nâu | Maureen De Wit | https://unsplash.com/photos/person-carrying-white-reebok-low-top-sneakers-cEot_30k978
+reebok_03.jpg | Giày nữ Reebok Club C xám hồng | Markus Clemens | https://unsplash.com/photos/pair-of-gray-reebok-mid-top-sneakers--IIHrcciYEg
+reebok_04.jpg | Giày chạy bộ nam Reebok trắng cam | Sayan Majhi | https://unsplash.com/photos/a-pair-of-white-and-orange-shoes-on-a-white-surface-418UmUPzlkI
+reebok_05.jpg | Giày bóng rổ nam Reebok Shaqnosis | Ben Iwara | https://unsplash.com/photos/a-person-standing-on-top-of-a-white-box-oPPRa-u_Rwo
+reebok_06.jpg | Giày nữ Reebok Zig trắng tím | Grailify | https://unsplash.com/photos/white-and-black-nike-air-max-HfZYbfvAdyY
+underarmour_01.jpg | Giày bóng rổ nam Under Armour xám cam | Taylor Siebert | https://unsplash.com/photos/white-and-black-nike-basketball-shoes-HlP544raW4o
+underarmour_02.jpg | Giày bóng rổ nam Under Armour Curry xanh | Abhay siby Mathew | https://unsplash.com/photos/a-pair-of-blue-and-yellow-shoes-on-a-ledge-kdNBDNpgBOk
+underarmour_03.jpg | Áo ba lỗ nam Under Armour trắng | Shan A. Rajpoot | https://unsplash.com/photos/a-muscular-man-lifts-dumbbells-at-the-gym-yqI0r1AMSsQ
+underarmour_04.jpg | Áo khoác nữ Under Armour be | Brandon Erlinger-Ford | https://unsplash.com/photos/woman-standing-while-wearing-white-under-armour-zip-up-jacket-GzYlpXmVn9A
+underarmour_05.jpg | Túi trống nữ Under Armour hồng | Charles Puaud | https://unsplash.com/photos/woman-with-pink-duffel-bag-walking-on-sidewalk-YFFj8Vv9v8c
+underarmour_06.jpg | Áo tập không tay nam Under Armour đen | Shan A. Rajpoot | https://unsplash.com/photos/man-at-a-gym-taking-a-break-id0SiQ1f-5o
+underarmour_08.jpg | Áo khoác chạy bộ nữ Under Armour xanh | Bluewater Sweden | https://unsplash.com/photos/a-woman-in-a-blue-jacket-drinking-from-a-cup-nmbeveSl0sU
+underarmour_10.jpg | Áo khoác gió nữ Under Armour nâu nhạt | Brandon Erlinger-Ford | https://unsplash.com/photos/woman-in-beige-under-armour-jacket-during-daytime-t2qXy-QL0Po
+thenorthface_01.jpg | Áo phao nam The North Face Himalayan đỏ | Dmytro Lutsenko | https://unsplash.com/photos/a-man-wearing-a-red-jacket-and-goggles-z6S8ZBwTZ3E
+thenorthface_02.jpg | Áo khoác The North Face Mountain vàng đen | Matthew Cabret | https://unsplash.com/photos/black-and-white-adidas-shirt-cZIUy9lCTV0
+thenorthface_03.jpg | Áo khoác phao nam The North Face đen | Benjamin Szabo | https://unsplash.com/photos/man-wearing-black-the-north-face-bubble-jacket-3azXYMg-Y8o
+thenorthface_04.jpg | Áo phao nam The North Face Nuptse đen | Subhaan Saleem | https://unsplash.com/photos/man-in-black-bubble-jacket-standing-on-brown-grass-field-during-daytime-Pvh9yjhL9W4
+thenorthface_05.jpg | Áo khoác nam The North Face đỏ đen | Omar Ob | https://unsplash.com/photos/man-in-black-and-red-zip-up-jacket-and-orange-knit-cap-wRhudj1vuJU
+thenorthface_06.jpg | Áo khoác nam The North Face trắng xám | Jaime Dantas | https://unsplash.com/photos/a-man-standing-in-a-field-with-a-frisbee-in-his-hand-fflGFv_5Mr4
+thenorthface_07.jpg | Áo khoác nữ The North Face đen | Jonas Denil | https://unsplash.com/photos/girl-in-black-jacket-standing-on-white-snow-during-daytime-ulJD4L8kT7o
+thenorthface_08.jpg | Áo khoác lông nữ The North Face kem | Bernd Dittrich | https://unsplash.com/photos/cream-and-white-puffer-jacket-with-fuzzy-sleeves-aJZU6Kt3wWU
+thenorthface_09.jpg | Ba lô The North Face Base Camp đỏ | Artem Stoliar | https://unsplash.com/photos/a-man-with-a-red-backpack-walking-in-the-snow-nj84knyin5w
+thenorthface_10.jpg | Túi rút The North Face xanh rêu | Pech Visoth | https://unsplash.com/photos/outdoor-gear-laid-out-on-a-wooden-surface-ni0SWTXXJAo
+jordan_01.jpg | Giày nam Air Jordan 1 High đỏ đen | Piyush Haswani | https://unsplash.com/photos/a-pair-of-red-and-black-sneakers-uZBmk7vLsXc
+jordan_02.jpg | Giày nữ Air Jordan 1 Mid trắng đen | Klim Musalimov | https://unsplash.com/photos/white-and-black-nike-air-jordan-1-CMGKxMmZcRk
+jordan_03.jpg | Giày nam Air Jordan 1 Low đỏ trắng | HamZa NOUASRIA | https://unsplash.com/photos/a-red-and-white-shoe-x_XDSQODS54
+jordan_04.jpg | Giày nam Air Jordan 4 trắng xám | Piyush Haswani | https://unsplash.com/photos/a-pair-of-shoes-asD3pM3lSkA
+jordan_05.jpg | Giày Air Jordan 1 High vàng đen | Piyush Haswani | https://unsplash.com/photos/a-pair-of-shoes-oEPgAvTXiHw
+jordan_06.jpg | Giày nữ Air Jordan 1 Mid trắng đỏ đen | Ryan Plomp | https://unsplash.com/photos/black-white-and-red-nike-high-top-sneaker-76w_eDO1u1E
+jordan_07.jpg | Giày nam Air Jordan 4 Fire Red | Lewis Pugsley | https://unsplash.com/photos/white-red-and-black-nike-air-max-90-KeAJ36SRgdw
+jordan_10.jpg | Áo hoodie nam Jordan xám đậm | Project 290 | https://unsplash.com/photos/man-in-black-and-white-sweater-standing-on-the-street-mf63T_4Gauw
+fila_01.jpg | Giày Fila Disruptor trắng | Tom Radetzki | https://unsplash.com/photos/white-and-black-adidas-athletic-shoes-SzVXG6FFh0Q
+fila_02.jpg | Giày nữ Fila đế cao trắng | Mikhail Tyrsyna | https://unsplash.com/photos/person-wearing-white-nike-athletic-shoes-eTOvMQVgrag
+fila_03.jpg | Bộ đồ thể thao nữ Fila đen đỏ | Lefteris kallergis | https://unsplash.com/photos/woman-in-black-and-red-fila-shirt-lying-on-brown-wooden-panel-zfmNBavCgdg
+fila_04.jpg | Áo thun ngắn nữ Fila phối màu | Lefteris kallergis | https://unsplash.com/photos/woman-in-black-and-red-tracking-pants-standing-in-front-of-gate-W--QgtZXFvI
+
+B. ẢNH THỜI TRANG MINH HỌA CÙNG KIỂU, KHÔNG CHẮC LÀ HÀNG CỦA HÃNG GHI TRONG TÊN (45 hình)
+puma_09.jpg | Quần short nam Puma đỏ đô | Philip Myrtorp | https://unsplash.com/photos/a-man-in-a-black-shirt-and-red-shorts-A_xuGH5aSuc
+reebok_07.jpg | Bộ đồ thể thao nữ Reebok xanh đen | Rodrigo Rodrigues | https://unsplash.com/photos/woman-in-navy-blue-tracksuit-stands-on-a-city-street-2Hu2ZPmkzBA
+reebok_08.jpg | Bộ đồ nỉ nữ Reebok xám | Jadon Johnson | https://unsplash.com/photos/a-young-woman-in-a-blue-tracksuit-squats-in-grass-4Xh8twzRKcs
+reebok_09.jpg | Quần nỉ nữ Reebok xám | engin akyurt | https://unsplash.com/photos/woman-in-gray-tank-top-and-gray-pants-oXYGKCYhQOI
+reebok_10.jpg | Áo hoodie nam Reebok be | The Ian | https://unsplash.com/photos/men-wearing-a-grey-hoodie-jacket-leaning-in-a-wall-during-daytime-ZCoqcrWp9GY
+underarmour_07.jpg | Bộ đồ chạy bộ nữ Under Armour đen | Daniel Lincoln | https://unsplash.com/photos/woman-in-athletic-wear-sitting-on-outdoor-stairs-i1N2fzke8OI
+underarmour_09.jpg | Bộ đồ tập nam Under Armour đen | Anastase Maragos | https://unsplash.com/photos/woman-in-black-long-sleeve-shirt-and-black-pants-sitting-on-exercise-equipment-HyvE5SiKMUs
+jordan_08.jpg | Áo bóng rổ nam Chicago Bulls số 23 | Abhay siby Mathew | https://unsplash.com/photos/a-close-up-of-a-basketball-jersey-with-the-number-23-on-it-bGMjzkeAGkQ
+jordan_09.jpg | Quần jogger nữ Jordan xám | Mike Von | https://unsplash.com/photos/woman-in-black-t-shirt-and-gray-pants-sitting-on-white-metal-railings-during-daytime-rj8ohjW9RBA
+fila_05.jpg | Áo thun chạy bộ nữ Fila tím hồng | nobleseed | https://unsplash.com/photos/woman-running-on-park-path-1hdJIOOBJ18
+fila_06.jpg | Bộ đồ tennis nữ Fila trắng tím | Cuong Doan | https://unsplash.com/photos/womens-white-sleeveless-top-and-white-skirt-LH5zrpVyWQE
+fila_07.jpg | Chân váy dài xếp ly nữ Fila trắng | Zulfugar Karimov | https://unsplash.com/photos/woman-in-black-top-and-white-skirt-by-water-DOjc05Z9zeA
+fila_08.jpg | Áo khoác nam Fila đỏ sọc trắng | Reza Hasannia | https://unsplash.com/photos/a-man-in-a-red-jacket-and-sunglasses-leaning-against-a-wall-6bIhW4zMGUc
+fila_09.jpg | Áo nỉ nữ Fila xanh da trời | Jeffery Erhunse | https://unsplash.com/photos/woman-in-blue-dress-sitting-on-tennis-court-xvl_cfsMQ8M
+fila_10.jpg | Áo nỉ nam Fila xanh đậm | Andrew Valdivia | https://unsplash.com/photos/man-in-black-sweater-and-white-shorts-standing-on-sidewalk-during-daytime-0Wc1xvxm-U0
+uniqlo_01.jpg | Áo thun nam Uniqlo cổ tròn trắng | Anomaly | https://unsplash.com/photos/man-wearing-white-crew-neck-t-shirts-WWesmHEgXDs
+uniqlo_02.jpg | Áo thun Uniqlo xanh lá | Keagan Henman | https://unsplash.com/photos/green-t-shirts-on-wooden-hangers-xPJYL0l5Ii8
+uniqlo_03.jpg | Áo dài tay nữ Uniqlo kẻ sọc | Maria Ionova | https://unsplash.com/photos/white-and-black-striped-long-sleeve-shirt-LLHs1CN-5UU
+uniqlo_04.jpg | Áo sơ mi không tay nữ Uniqlo trắng | MANITO SILK | https://unsplash.com/photos/a-young-woman-in-a-white-sleeveless-shirt-g4nUezDE0Yg
+uniqlo_05.jpg | Áo polo nam Uniqlo tím nhạt | BANDAR BAANT | https://unsplash.com/photos/man-in-a-light-purple-polo-shirt-and-black-jeans-acDOZXe5UtQ
+uniqlo_06.jpg | Áo phao nữ Uniqlo kem | Reynier Carl | https://unsplash.com/photos/a-woman-wearing-a-white-jacket-and-sunglasses-87m1_NfKld4
+uniqlo_07.jpg | Áo phao nam Uniqlo siêu nhẹ đen | Khalid Boutchich | https://unsplash.com/photos/man-in-black-zip-up-jacket-and-blue-denim-jeans-standing-beside-gray-concrete-wall-during-uLWk3kDXBgU
+uniqlo_08.jpg | Quần jean nữ Uniqlo ống đứng xanh | KAi'S PHOTOGRAPHY | https://unsplash.com/photos/woman-in-white-tank-top-and-blue-denim-jeans-sitting-on-white-chair-2s3GhhJz2uY
+uniqlo_09.jpg | Quần jean nam Uniqlo xanh đậm | TuanAnh Blue | https://unsplash.com/photos/a-pair-of-blue-jeans-on-a-white-background-9yoXrG6Er_g
+uniqlo_10.jpg | Áo len nam Uniqlo xanh đậm | David Suarez | https://unsplash.com/photos/woman-in-gray-sweater-standing-on-brown-wooden-dock-during-daytime-4a1nNlrS5ZI
+zara_01.jpg | Đầm dạ hội nữ Zara đỏ | R N | https://unsplash.com/photos/woman-in-red-sleeveless-dress-standing-on-gray-concrete-floor-during-daytime-tyfqOL1FAQc
+zara_02.jpg | Bộ vest nam Zara xanh navy | Mohamad Khosravi | https://unsplash.com/photos/man-in-blue-suit-standing-on-sidewalk-during-daytime--eb0moHDPBI
+zara_03.jpg | Áo kiểu nữ Zara trắng thắt nơ | Laura Chouette | https://unsplash.com/photos/woman-in-white-long-sleeve-shirt-WQgvRkmqRrg
+zara_04.jpg | Áo khoác bomber Zara nâu đất | Tobias Tullius | https://unsplash.com/photos/brown-bomber-jacket-on-hanger-Fg15LdqpWrs
+zara_05.jpg | Áo sơ mi nam Zara trắng | Mohamad Khosravi | https://unsplash.com/photos/man-in-white-shirt-and-suspenders-Ll6ggwPpKIo
+zara_06.jpg | Quần tây ống rộng nữ Zara đen | Ramo Roso | https://unsplash.com/photos/woman-in-white-shirt-and-black-wide-leg-pants-9E7s5oyDmxg
+zara_07.jpg | Áo khoác da lộn nam Zara cam đất | Mohamad Khosravi | https://unsplash.com/photos/man-in-tan-jacket-and-jeans-d54wbtjedog
+zara_08.jpg | Đầm ôm nữ Zara xám nhạt | Corey Saldana | https://unsplash.com/photos/woman-in-gray-tank-top-and-blue-denim-shorts-wearing-brown-sun-hat-standing-on-sidewalk-pIKQbdSzF_k
+zara_09.jpg | Chân váy xòe nữ Zara đen | Laura Chouette | https://unsplash.com/photos/woman-in-black-and-white-striped-long-sleeve-dress-WLSiDqaBeuc
+zara_10.jpg | Áo kiểu nữ Zara đỏ | Robert Chan | https://unsplash.com/photos/a-woman-in-a-red-blouse-with-a-necklace-gW4IWjDOZ8Q
+handm_01.jpg | Áo thun H&M in hình mèo | Alex Haigh | https://unsplash.com/photos/white-and-blue-cat-printed-crew-neck-t-shirt-fEt6Wd4t4j0
+handm_02.jpg | Bộ đồ nỉ nữ H&M xám | MANITO SILK | https://unsplash.com/photos/woman-wearing-a-grey-loungewear-set-indoors-JnaE8DVckB4
+handm_03.jpg | Áo thun nam H&M đen | Ryan Hoffman | https://unsplash.com/photos/black-crew-neck-t-shirt-6Nub980bI3I
+handm_04.jpg | Áo len nữ H&M trắng kem | Valna Studio | https://unsplash.com/photos/person-wearing-grey-knit-sweater-mU88MlEFcoU
+handm_05.jpg | Quần short jean nữ H&M xanh nhạt | engin akyurt | https://unsplash.com/photos/blue-denim-shorts-on-white-surface-Hd4nlxLgIbA
+handm_06.jpg | Chân váy hoa nữ H&M kem | Alexander Mass | https://unsplash.com/photos/person-in-floral-skirt-and-sneakers-walking-outdoors-hZUhV_4WfWE
+handm_07.jpg | Áo thun nam H&M hồng tím | Marlon Alves | https://unsplash.com/photos/man-in-pink-crew-neck-t-shirt-wearing-black-sunglasses-A0mSSCEVh9A
+handm_08.jpg | Bộ đồ nỉ nữ H&M hồng | ola szkolda | https://unsplash.com/photos/young-woman-in-pink-tracksuit-pulling-up-her-hoodie-g49VXct90u8
+handm_09.jpg | Áo hoodie H&M trắng | Mediamodifier | https://unsplash.com/photos/white-hoodie-and-distressed-jeans-kJXGTOY1wLQ
+handm_10.jpg | Áo sơ mi nam H&M kẻ ca rô đỏ | Mohamad Khosravi | https://unsplash.com/photos/man-in-red-and-white-checkered-dress-shirt-and-black-pants-standing-beside-black-car-during-YP9DYK6j5cM
