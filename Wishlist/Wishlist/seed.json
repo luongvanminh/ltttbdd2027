@@ -1,0 +1,4 @@
+[
+  { "id": 1, "name": "Giày chạy bộ nam Nike", "price": 2500000.0, "note": "Cỡ 42" },
+  { "id": 2, "name": "Áo thun nữ Adidas", "price": 650000.0 }
+]
