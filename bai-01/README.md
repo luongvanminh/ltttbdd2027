@@ -7,8 +7,9 @@
 | [bai-tap-11](bai-tap-11) | Làm xong Bài tập 11: các bài tập 1, 6, 7, 11 của phần chính |
 | [bai-tap-22](bai-tap-22) | Làm xong Bài tập 22: thêm các bài tập 15, 16, 18, 21, 22 làm tiếp trên lớp |
 | [hoan-chinh](hoan-chinh) | Bài làm xong toàn bộ |
+| [swift](swift) | Code cho iPhone, mở bằng Xcode trên máy Mac |
 
-Mỗi thư mục code là một dự án riêng, mở bằng Android Studio.
+Mỗi thư mục code là một dự án riêng, mở bằng Android Studio. Riêng thư mục `swift` mở bằng Xcode.
 
 Cách tải về và chạy: xem [trang chính](../README.md#tải-code-về-và-chạy).
 
