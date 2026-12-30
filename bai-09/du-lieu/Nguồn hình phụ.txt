@@ -1,0 +1,44 @@
+Hình phụ của Bài 9 (product_images). Tất cả từ Unsplash, giấy phép https://unsplash.com/license
+File không có trong danh sách này là phần cận cảnh, cắt từ chính ảnh gốc của hình chính (tác giả như hình chính).
+
+nike_01_2.jpg | Ryan Waring | https://unsplash.com/photos/white-black-and-red-shoe-sole-j7zu2kpTnwY | https://images.unsplash.com/photo-1548801133-da353ebb1d97
+nike_03_2.jpg | Luis Felipe Lins | https://unsplash.com/photos/white-and-red-nike-athletic-shoe-J2-wAQDckus | https://images.unsplash.com/photo-1600185365483-26d7a4cc7519
+nike_04_2.jpg | HamZa NOUASRIA | https://unsplash.com/photos/a-white-shoe-on-a-black-background-sEEB0CtXsyI | https://images.unsplash.com/photo-1656230259229-aa2634e3352c
+nike_04_3.jpg | Saba | https://unsplash.com/photos/a-pair-of-white-nike-air-force-sneakers-9UeAQ_DDoVk | https://images.unsplash.com/photo-1637962032623-a692b4bd4a84
+nike_07_2.jpg | Pablo Soriano | https://unsplash.com/photos/man-standing-wearing-black-nike-hoodie-Hnp-cs9QVOc | https://images.unsplash.com/photo-1552337557-45792b252a2e
+nike_07_3.jpg | Pablo Soriano | https://unsplash.com/photos/man-wearing-black-nike-pullover-hoodie--nfxjCFNx_k | https://images.unsplash.com/photo-1552337480-48918be048b9
+adidas_01_2.jpg | Oso Production | https://unsplash.com/photos/a-close-up-of-a-persons-white-and-blue-adidas-sneakers-A-f_h_KOz5U | https://images.unsplash.com/photo-1710869066212-e1bd500b42ce
+adidas_03_2.jpg | Kati Hoehl | https://unsplash.com/photos/white-and-black-adidas-high-top-sneakers-l2nPmUJFV1c | https://images.unsplash.com/photo-1620844595703-c47c4ad2cc2a
+adidas_08_2.jpg | Maxim Mushnikov | https://unsplash.com/photos/man-in-red-and-white-long-sleeve-shirt-standing-near-green-trees-during-daytime-BIZiSDj6_70 | https://images.unsplash.com/photo-1589178678142-e2b695ab7a6d
+puma_04_2.jpg | Maria Fernanda Pissioli | https://unsplash.com/photos/red-and-white-nike-athletic-shoes-on-black-metal-bar-0SxStKdQ-iM | https://images.unsplash.com/photo-1626298051747-1ba4ff5cd5a1
+puma_06_2.jpg | Zakaria Issaad | https://unsplash.com/photos/a-close-up-of-a-shoe-on-a-shelf-p9AOeRM4Dhc | https://images.unsplash.com/photo-1715692965423-28e7b823a60d
+puma_07_2.jpg | Zakaria Issaad | https://unsplash.com/photos/a-white-and-red-sneaker-on-top-of-a-table-LjBQidePZYA | https://images.unsplash.com/photo-1715693754061-fa58592c2e7e
+puma_07_3.jpg | Zakaria Issaad | https://unsplash.com/photos/a-white-and-red-sneaker-on-a-table-rKVvfSXMCYc | https://images.unsplash.com/photo-1715693754281-c5d0b913b3bd
+puma_08_2.jpg | The DK Photography | https://unsplash.com/photos/white-sneaker-on-dark-background-NUoPWImmjCU | https://images.unsplash.com/photo-1608231387042-66d1773070a5
+puma_08_3.jpg | The DK Photography | https://unsplash.com/photos/white-nike-low-top-sneaker-b9e8ffVw5XY | https://images.unsplash.com/photo-1608230164697-c791326d284c
+puma_08_4.jpg | The DK Photography | https://unsplash.com/photos/white-nike-athletic-shoes-on-white-background-A8HaTLON5Gg | https://images.unsplash.com/photo-1608229751021-ed4bd8677753
+newbalance_05_2.jpg | Maria Fernanda Pissioli | https://unsplash.com/photos/a-pair-of-blue-sneakers-with-white-laces-tPmN3pHx8T0 | https://images.unsplash.com/photo-1680204101678-01741d4d4a2a
+newbalance_06_2.jpg | Barry A | https://unsplash.com/photos/a-close-up-of-a-white-and-yellow-shoe-EPqiSVDO8c8 | https://images.unsplash.com/photo-1714158508794-dacc77d2242e
+reebok_02_2.jpg | Audrey Shattuck | https://unsplash.com/photos/person-wearing-white-nike-air-force-1-low-APuCR_k4ve8 | https://images.unsplash.com/photo-1629138074901-afcd8f576370
+reebok_06_2.jpg | Grailify | https://unsplash.com/photos/person-wearing-black-white-and-green-nike-athletic-shoe-1bu2dmchN38 | https://images.unsplash.com/photo-1580977251946-c5f692a4db0d
+reebok_06_3.jpg | Grailify | https://unsplash.com/photos/person-wearing-black-and-white-nike-air-max-90-WjT22VoDMIU | https://images.unsplash.com/photo-1580977251970-221b2fa3f554
+reebok_07_2.jpg | Rodrigo Rodrigues | https://unsplash.com/photos/young-woman-in-blue-outfit-sitting-on-a-street-bench-N7QCgpQYhCs | https://images.unsplash.com/photo-1780396509071-655803e6cfc6
+underarmour_01_2.jpg | Taylor Siebert | https://unsplash.com/photos/orange-and-black-nike-basketball-qmDB3JT9nzU | https://images.unsplash.com/photo-1604726923595-501ae4d69503
+underarmour_06_2.jpg | Shan A. Rajpoot | https://unsplash.com/photos/man-stands-in-gym-after-his-workout-KM_O0QHXwh4 | https://images.unsplash.com/photo-1744551472726-24a3eb12e82a
+thenorthface_02_2.jpg | Andrea Rondon | https://unsplash.com/photos/person-in-black-and-yellow-jacket-PHhmcXoO8xM | https://images.unsplash.com/photo-1618329918461-51bb072e0ea5
+thenorthface_06_2.jpg | Jaime Dantas | https://unsplash.com/photos/a-man-standing-in-a-field-with-a-frisbee-vqSPxLmrL9I | https://images.unsplash.com/photo-1637705172161-a08c8f5e8cea
+jordan_01_2.jpg | Karsten Winegeart | https://unsplash.com/photos/a-pair-of-red-white-and-black-sneakers-40_-8EDMHGQ | https://images.unsplash.com/photo-1695748966450-3abe5c25b481
+jordan_03_2.jpg | HamZa NOUASRIA | https://unsplash.com/photos/a-red-and-white-shoe-8drAKKl1-_8 | https://images.unsplash.com/photo-1656944227480-98180d2a5155
+jordan_04_2.jpg | Piyush Haswani | https://unsplash.com/photos/a-white-and-black-shoe-pmX_QVWmKpQ | https://images.unsplash.com/photo-1656335219028-dcd6c0759162
+jordan_05_2.jpg | Piyush Haswani | https://unsplash.com/photos/a-black-and-yellow-shoe--irFSC0WKFI | https://images.unsplash.com/photo-1661324351090-6597afc014b4
+fila_01_2.jpg | Jamie Street | https://unsplash.com/photos/person-wearing-white-fila-running-shoes-oD5JxhSlt6Q | https://images.unsplash.com/photo-1567709816966-a1f1d1af8a3f
+uniqlo_06_2.jpg | mahdi chaghari | https://unsplash.com/photos/a-woman-in-a-white-jacket-and-sunglasses-6ahiek0WdYc | https://images.unsplash.com/photo-1672753755427-bfb181778972
+uniqlo_07_2.jpg | Khalid Boutchich | https://unsplash.com/photos/man-in-black-bubble-jacket-standing-near-white-wall-during-daytime-IDIcejM1UVk | https://images.unsplash.com/photo-1614031690564-1c69960b3e2c
+zara_02_2.jpg | Mohamad Khosravi | https://unsplash.com/photos/man-in-blue-suit-standing-HgyAIYvMWkw | https://images.unsplash.com/photo-1617137984095-74e4e5e3613f
+zara_02_3.jpg | Benjamin R. | https://unsplash.com/photos/man-in-blue-suit-jacket-and-black-pants-Eav5V0COmQ4 | https://images.unsplash.com/photo-1594938328870-9623159c8c99
+zara_07_2.jpg | Mohamad Khosravi | https://unsplash.com/photos/man-in-brown-zip-up-jacket-and-blue-denim-jeans-sitting-on-brown-concrete-bench-during-DuY4JP2M34Q | https://images.unsplash.com/photo-1620228922597-cca58f177310
+zara_07_3.jpg | Khalid Boutchich | https://unsplash.com/photos/man-in-brown-zip-up-jacket-and-blue-denim-jeans-standing-beside-black-metal-gate-during-2K28x5vdpFw | https://images.unsplash.com/photo-1620868716011-a4839d97163e
+handm_08_2.jpg | ola szkolda | https://unsplash.com/photos/young-woman-in-pink-tracksuit-smiling-adjusting-her-sneaker--tXpFr7QoEg | https://images.unsplash.com/photo-1779675789410-85a43261a172
+handm_08_3.jpg | ola szkolda | https://unsplash.com/photos/blonde-woman-in-pink-hoodie-and-sweatpants-on-blue-sofa-zJVqsareRlg | https://images.unsplash.com/photo-1779675790075-0664fa375981
+handm_09_2.jpg | Mediamodifier | https://unsplash.com/photos/a-woman-posing-for-a-picture-Cglj4LP4GTQ | https://images.unsplash.com/photo-1663573688938-2b3e7ea2ab33
+handm_10_2.jpg | Hashim hadi | https://unsplash.com/photos/man-wearing-red-and-black-checked-sport-shirt-XLvLGDu_5wE | https://images.unsplash.com/photo-1566476469658-598a020cec56

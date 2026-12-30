@@ -1,0 +1,26 @@
+package com.minhlv.thuchanhbuoi9.data.local
+
+import androidx.room3.Database
+import androidx.room3.RoomDatabase
+import com.minhlv.thuchanhbuoi9.data.local.dao.CategoryDao
+import com.minhlv.thuchanhbuoi9.data.local.dao.ProductDao
+import com.minhlv.thuchanhbuoi9.data.local.dao.UserDao
+import com.minhlv.thuchanhbuoi9.data.model.CategoryModel
+import com.minhlv.thuchanhbuoi9.data.model.ProductImageModel
+import com.minhlv.thuchanhbuoi9.data.model.ProductModel
+
+@Database(
+    entities = [
+        UserEntity::class,
+        CategoryModel::class,
+        ProductModel::class,
+        ProductImageModel::class
+    ],
+    version = 3,
+    exportSchema = false
+)
+abstract class AppDatabase : RoomDatabase() {
+    abstract fun userDao(): UserDao
+    abstract fun categoryDao(): CategoryDao
+    abstract fun productDao(): ProductDao
+}
