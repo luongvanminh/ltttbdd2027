@@ -1,0 +1,964 @@
+{
+  "data": [
+    {
+      "id": 1,
+      "name": "Giày chạy bộ nam Nike Free đỏ",
+      "price": 3290000,
+      "img": "nike_01.jpg",
+      "desc": "Giày chạy bộ thân dệt đỏ rực, logo trắng nổi bật, đế mềm uốn theo bàn chân.",
+      "catId": 1
+    },
+    {
+      "id": 2,
+      "name": "Giày nữ Nike Air Force 1 Shadow pastel",
+      "price": 3090000,
+      "img": "nike_02.jpg",
+      "desc": "Giày đế dày phối màu pastel xanh, hồng và vàng, trẻ trung dễ thương.",
+      "catId": 1
+    },
+    {
+      "id": 3,
+      "name": "Giày nam Nike Air Max 1 trắng cam",
+      "price": 3590000,
+      "img": "nike_03.jpg",
+      "desc": "Kiểu dáng kinh điển với đệm khí ở gót, phối trắng và cam tươi.",
+      "catId": 1
+    },
+    {
+      "id": 4,
+      "name": "Giày nam Nike Air Force 1 trắng",
+      "price": 2929000,
+      "img": "nike_04.jpg",
+      "desc": "Giày da trắng cổ thấp, dễ phối với mọi trang phục, đế êm chân.",
+      "catId": 1
+    },
+    {
+      "id": 5,
+      "name": "Giày tập nam Nike SuperRep xanh neon",
+      "price": 2990000,
+      "img": "nike_05.jpg",
+      "desc": "Giày tập gym màu xanh neon nổi bật, đế rộng giữ thăng bằng tốt.",
+      "catId": 1
+    },
+    {
+      "id": 6,
+      "name": "Áo hoodie nữ Nike đen",
+      "price": 1690000,
+      "img": "nike_06.jpg",
+      "desc": "Áo nỉ có mũ màu đen, logo nhỏ trước ngực, mặc đi tập hay đi chơi đều hợp.",
+      "catId": 1
+    },
+    {
+      "id": 7,
+      "name": "Áo hoodie nam Nike đen",
+      "price": 1790000,
+      "img": "nike_07.jpg",
+      "desc": "Áo nỉ có mũ, logo thêu trắng, túi trước rộng, giữ ấm tốt.",
+      "catId": 1
+    },
+    {
+      "id": 8,
+      "name": "Áo thun nam Nike Air xanh nhạt",
+      "price": 890000,
+      "img": "nike_08.jpg",
+      "desc": "Áo thun cotton in logo lớn và chữ AIR, mềm và thoáng.",
+      "catId": 1
+    },
+    {
+      "id": 9,
+      "name": "Áo khoác nam Nike trắng có mũ",
+      "price": 2350000,
+      "img": "nike_09.jpg",
+      "desc": "Áo khoác khóa kéo màu trắng, viền đen ở tay áo, dáng thể thao.",
+      "catId": 1
+    },
+    {
+      "id": 10,
+      "name": "Quần legging nữ Nike Pro đen",
+      "price": 1190000,
+      "img": "nike_10.jpg",
+      "desc": "Quần tập ôm vừa, lưng thun in chữ Nike, co giãn và mau khô.",
+      "catId": 1
+    },
+    {
+      "id": 11,
+      "name": "Giày nam Adidas Forum trắng xanh",
+      "price": 2700000,
+      "img": "adidas_01.jpg",
+      "desc": "Giày bóng rổ cổ điển, ba sọc xanh dương, có quai dán chắc chân.",
+      "catId": 2
+    },
+    {
+      "id": 12,
+      "name": "Giày chạy bộ nam Adidas đen trắng",
+      "price": 2600000,
+      "img": "adidas_02.jpg",
+      "desc": "Giày chạy thân dệt màu đen, ba sọc trắng, đế êm và nhẹ.",
+      "catId": 2
+    },
+    {
+      "id": 13,
+      "name": "Giày nữ Adidas Top Ten cổ cao trắng đen",
+      "price": 2400000,
+      "img": "adidas_03.jpg",
+      "desc": "Giày cổ cao phối trắng đen, ba sọc nổi bật, hợp phong cách đường phố.",
+      "catId": 2
+    },
+    {
+      "id": 14,
+      "name": "Giày Adidas Country trắng xanh đen",
+      "price": 2300000,
+      "img": "adidas_04.jpg",
+      "desc": "Giày da trắng phong cách cổ điển, logo ở gót, nam nữ đều mang được.",
+      "catId": 2
+    },
+    {
+      "id": 15,
+      "name": "Áo thun nam Adidas đỏ",
+      "price": 850000,
+      "img": "adidas_05.jpg",
+      "desc": "Áo thun đỏ in chữ Adidas, ba sọc trắng trên vai, chất cotton mềm.",
+      "catId": 2
+    },
+    {
+      "id": 16,
+      "name": "Áo thun Adidas Originals trắng",
+      "price": 890000,
+      "img": "adidas_06.jpg",
+      "desc": "Áo thun trắng in logo ba lá lớn trước ngực, nam nữ đều mặc đẹp.",
+      "catId": 2
+    },
+    {
+      "id": 17,
+      "name": "Áo thun nữ Adidas xanh nhạt",
+      "price": 790000,
+      "img": "adidas_07.jpg",
+      "desc": "Áo thun dáng rộng màu xanh nhạt, logo nhỏ trước ngực.",
+      "catId": 2
+    },
+    {
+      "id": 18,
+      "name": "Áo khoác nam Adidas ba sọc đỏ",
+      "price": 1900000,
+      "img": "adidas_08.jpg",
+      "desc": "Áo khoác thể thao có mũ, khóa kéo, màu đỏ, ba sọc trắng dọc tay áo.",
+      "catId": 2
+    },
+    {
+      "id": 19,
+      "name": "Bộ đồ thể thao nữ Adidas đen",
+      "price": 2200000,
+      "img": "adidas_09.jpg",
+      "desc": "Bộ áo khoác và quần dài đen, ba sọc trắng hai bên, hợp chạy bộ.",
+      "catId": 2
+    },
+    {
+      "id": 20,
+      "name": "Áo bóng đá nữ Adidas Manchester United đỏ",
+      "price": 1900000,
+      "img": "adidas_10.jpg",
+      "desc": "Áo đấu câu lạc bộ Manchester United, ba sọc trắng trên vai, vải thoáng mát.",
+      "catId": 2
+    },
+    {
+      "id": 21,
+      "name": "Giày nam Puma X-Ray trắng đỏ",
+      "price": 2600000,
+      "img": "puma_01.jpg",
+      "desc": "Giày thể thao phối trắng, đỏ và xám, đế dày êm chân.",
+      "catId": 3
+    },
+    {
+      "id": 22,
+      "name": "Giày nữ Puma Rider trắng hồng",
+      "price": 2500000,
+      "img": "puma_02.jpg",
+      "desc": "Giày phối trắng, đen và hồng, nhẹ và trẻ trung.",
+      "catId": 3
+    },
+    {
+      "id": 23,
+      "name": "Giày nam Puma Suede xanh đen",
+      "price": 2200000,
+      "img": "puma_03.jpg",
+      "desc": "Giày da lộn xanh đen với sọc trắng cong đặc trưng của hãng.",
+      "catId": 3
+    },
+    {
+      "id": 24,
+      "name": "Giày Puma Suede đỏ đô",
+      "price": 2200000,
+      "img": "puma_04.jpg",
+      "desc": "Giày da lộn màu đỏ đô, sọc trắng, kiểu dáng cổ điển.",
+      "catId": 3
+    },
+    {
+      "id": 25,
+      "name": "Giày nữ Puma Mayze trắng",
+      "price": 2700000,
+      "img": "puma_05.jpg",
+      "desc": "Giày trắng đế cao, điểm nhấn đen và nhiều màu tươi.",
+      "catId": 3
+    },
+    {
+      "id": 26,
+      "name": "Giày nam Puma xanh đen đế vàng chanh",
+      "price": 2400000,
+      "img": "puma_06.jpg",
+      "desc": "Giày chạy phối xanh đen và trắng, gót vàng chanh nổi bật.",
+      "catId": 3
+    },
+    {
+      "id": 27,
+      "name": "Giày nam Puma trắng nâu đỏ",
+      "price": 1900000,
+      "img": "puma_07.jpg",
+      "desc": "Giày da trắng cổ thấp, sọc nâu đỏ, dễ phối đồ.",
+      "catId": 3
+    },
+    {
+      "id": 28,
+      "name": "Giày nữ Puma Smash trắng",
+      "price": 2100000,
+      "img": "puma_08.jpg",
+      "desc": "Giày da trắng cổ thấp, thân đục lỗ thoáng khí, dễ phối với mọi trang phục.",
+      "catId": 3
+    },
+    {
+      "id": 29,
+      "name": "Quần short nam Puma đỏ đô",
+      "price": 690000,
+      "img": "puma_09.jpg",
+      "desc": "Quần short thể thao lưng thun, vải nhẹ mau khô.",
+      "catId": 3
+    },
+    {
+      "id": 30,
+      "name": "Giày nữ Puma đế dày đen hồng",
+      "price": 2600000,
+      "img": "puma_10.jpg",
+      "desc": "Giày thể thao phối đen, trắng và hồng, đế dày êm, cá tính.",
+      "catId": 3
+    },
+    {
+      "id": 31,
+      "name": "Giày nam New Balance 997 xám bạc",
+      "price": 2800000,
+      "img": "newbalance_01.jpg",
+      "desc": "Giày da lộn xám bạc, chữ N lớn hai bên, đế êm mang cả ngày.",
+      "catId": 4
+    },
+    {
+      "id": 32,
+      "name": "Giày New Balance 2002R xanh ngọc",
+      "price": 3900000,
+      "img": "newbalance_02.jpg",
+      "desc": "Giày phối xanh ngọc và cam nhạt, thân lưới thoáng, đế dày êm.",
+      "catId": 4
+    },
+    {
+      "id": 33,
+      "name": "Giày nữ New Balance hồng",
+      "price": 2500000,
+      "img": "newbalance_03.jpg",
+      "desc": "Giày thể thao màu hồng nhẹ nhàng, dây trắng, mang êm chân.",
+      "catId": 4
+    },
+    {
+      "id": 34,
+      "name": "Giày nam New Balance 247 xanh rêu",
+      "price": 2400000,
+      "img": "newbalance_04.jpg",
+      "desc": "Giày thân dệt màu xanh rêu, đế trắng nhẹ, dễ phối quần jean.",
+      "catId": 4
+    },
+    {
+      "id": 35,
+      "name": "Giày New Balance 327 xanh dương",
+      "price": 2700000,
+      "img": "newbalance_05.jpg",
+      "desc": "Giày da lộn xanh dương, chữ N lớn, đế gai vòng lên gót.",
+      "catId": 4
+    },
+    {
+      "id": 36,
+      "name": "Giày chạy bộ nam New Balance trắng vàng",
+      "price": 4200000,
+      "img": "newbalance_06.jpg",
+      "desc": "Giày chạy đường dài, đế dày đàn hồi tốt, phối trắng và vàng.",
+      "catId": 4
+    },
+    {
+      "id": 37,
+      "name": "Giày nam New Balance trắng cổ thấp",
+      "price": 2100000,
+      "img": "newbalance_07.jpg",
+      "desc": "Giày da trắng tối giản, chữ N màu đen, hợp đi học và đi làm.",
+      "catId": 4
+    },
+    {
+      "id": 38,
+      "name": "Giày nam New Balance đỏ đô",
+      "price": 2300000,
+      "img": "newbalance_08.jpg",
+      "desc": "Giày màu đỏ đô nổi bật, hợp phối với quần jean sáng màu.",
+      "catId": 4
+    },
+    {
+      "id": 39,
+      "name": "Áo khoác nam New Balance đen",
+      "price": 1900000,
+      "img": "newbalance_09.jpg",
+      "desc": "Áo khoác mỏng in logo lớn sau lưng, cản gió tốt.",
+      "catId": 4
+    },
+    {
+      "id": 40,
+      "name": "Giày nữ New Balance 990 xám tím",
+      "price": 4500000,
+      "img": "newbalance_10.jpg",
+      "desc": "Giày da lộn xám xanh, chữ N màu tím, đế êm, hợp đi bộ đường dài.",
+      "catId": 4
+    },
+    {
+      "id": 41,
+      "name": "Giày nam Reebok trắng",
+      "price": 2100000,
+      "img": "reebok_01.jpg",
+      "desc": "Giày da trắng cổ thấp, đường nét đơn giản, dễ phối đồ.",
+      "catId": 5
+    },
+    {
+      "id": 42,
+      "name": "Giày Reebok Club C trắng đế nâu",
+      "price": 2200000,
+      "img": "reebok_02.jpg",
+      "desc": "Giày da trắng, logo xanh nhỏ, đế màu nâu cổ điển.",
+      "catId": 5
+    },
+    {
+      "id": 43,
+      "name": "Giày nữ Reebok Club C xám hồng",
+      "price": 2100000,
+      "img": "reebok_03.jpg",
+      "desc": "Giày da một màu xám hồng nhẹ nhàng, hợp mặc với váy.",
+      "catId": 5
+    },
+    {
+      "id": 44,
+      "name": "Giày chạy bộ nam Reebok trắng cam",
+      "price": 2300000,
+      "img": "reebok_04.jpg",
+      "desc": "Giày chạy phối trắng, đen và cam, gót êm giảm chấn.",
+      "catId": 5
+    },
+    {
+      "id": 45,
+      "name": "Giày bóng rổ nam Reebok Shaqnosis",
+      "price": 3900000,
+      "img": "reebok_05.jpg",
+      "desc": "Giày bóng rổ vòng xoáy đen trắng độc đáo của thập niên 90.",
+      "catId": 5
+    },
+    {
+      "id": 46,
+      "name": "Giày nữ Reebok Zig trắng tím",
+      "price": 3200000,
+      "img": "reebok_06.jpg",
+      "desc": "Giày đế răng cưa, phối trắng, tím và xanh ngọc cá tính.",
+      "catId": 5
+    },
+    {
+      "id": 47,
+      "name": "Bộ đồ thể thao nữ Reebok xanh đen",
+      "price": 1650000,
+      "img": "reebok_07.jpg",
+      "desc": "Bộ áo khoác và quần ống suông màu xanh đen, thoải mái khi vận động.",
+      "catId": 5
+    },
+    {
+      "id": 48,
+      "name": "Bộ đồ nỉ nữ Reebok xám",
+      "price": 1650000,
+      "img": "reebok_08.jpg",
+      "desc": "Bộ áo có mũ và quần nỉ dáng rộng, mềm ấm, thoải mái.",
+      "catId": 5
+    },
+    {
+      "id": 49,
+      "name": "Quần nỉ nữ Reebok xám",
+      "price": 990000,
+      "img": "reebok_09.jpg",
+      "desc": "Quần nỉ ống suông, lưng thun, túi có khóa kéo, mặc hằng ngày rất thoải mái.",
+      "catId": 5
+    },
+    {
+      "id": 50,
+      "name": "Áo hoodie nam Reebok be",
+      "price": 1390000,
+      "img": "reebok_10.jpg",
+      "desc": "Áo nỉ có mũ màu be, túi trước lớn, dáng rộng thoải mái.",
+      "catId": 5
+    },
+    {
+      "id": 51,
+      "name": "Giày bóng rổ nam Under Armour xám cam",
+      "price": 3500000,
+      "img": "underarmour_01.jpg",
+      "desc": "Giày bóng rổ đế êm, bám sân tốt, phối xám, đen và cam.",
+      "catId": 6
+    },
+    {
+      "id": 52,
+      "name": "Giày bóng rổ nam Under Armour Curry xanh",
+      "price": 3300000,
+      "img": "underarmour_02.jpg",
+      "desc": "Giày cổ cao xanh dương phối vàng, giữ cổ chân chắc chắn.",
+      "catId": 6
+    },
+    {
+      "id": 53,
+      "name": "Áo ba lỗ nam Under Armour trắng",
+      "price": 690000,
+      "img": "underarmour_03.jpg",
+      "desc": "Áo tập gym nách rộng, logo lớn trước ngực, thoáng mát.",
+      "catId": 6
+    },
+    {
+      "id": 54,
+      "name": "Áo khoác nữ Under Armour be",
+      "price": 2400000,
+      "img": "underarmour_04.jpg",
+      "desc": "Áo khoác có mũ khóa kéo, cản gió, logo nhỏ trước ngực.",
+      "catId": 6
+    },
+    {
+      "id": 55,
+      "name": "Túi trống nữ Under Armour hồng",
+      "price": 1200000,
+      "img": "underarmour_05.jpg",
+      "desc": "Túi thể thao màu hồng, quai đeo vai, đựng đủ đồ đi tập.",
+      "catId": 6
+    },
+    {
+      "id": 56,
+      "name": "Áo tập không tay nam Under Armour đen",
+      "price": 650000,
+      "img": "underarmour_06.jpg",
+      "desc": "Áo tập không tay ôm vừa, vải nhẹ co giãn, mau khô.",
+      "catId": 6
+    },
+    {
+      "id": 57,
+      "name": "Bộ đồ chạy bộ nữ Under Armour đen",
+      "price": 1100000,
+      "img": "underarmour_07.jpg",
+      "desc": "Bộ đồ ôm vừa, vải mau khô, hợp chạy bộ ngoài trời.",
+      "catId": 6
+    },
+    {
+      "id": 58,
+      "name": "Áo khoác chạy bộ nữ Under Armour xanh",
+      "price": 1500000,
+      "img": "underarmour_08.jpg",
+      "desc": "Áo khoác ôm nhẹ, cổ cao, vải co giãn, hợp chạy bộ buổi sáng.",
+      "catId": 6
+    },
+    {
+      "id": 59,
+      "name": "Bộ đồ tập nam Under Armour đen",
+      "price": 1250000,
+      "img": "underarmour_09.jpg",
+      "desc": "Áo dài tay và quần ôm giữ cơ, hợp tập gym.",
+      "catId": 6
+    },
+    {
+      "id": 60,
+      "name": "Áo khoác gió nữ Under Armour nâu nhạt",
+      "price": 2100000,
+      "img": "underarmour_10.jpg",
+      "desc": "Áo khoác có mũ dáng rộng, cản gió, logo nhỏ sau vai.",
+      "catId": 6
+    },
+    {
+      "id": 61,
+      "name": "Áo phao nam The North Face Himalayan đỏ",
+      "price": 7900000,
+      "img": "thenorthface_01.jpg",
+      "desc": "Áo phao dày có mũ, chịu lạnh rất tốt, hợp leo núi tuyết.",
+      "catId": 7
+    },
+    {
+      "id": 62,
+      "name": "Áo khoác The North Face Mountain vàng đen",
+      "price": 5200000,
+      "img": "thenorthface_02.jpg",
+      "desc": "Áo khoác chống nước phối vàng và đen, logo thêu lớn.",
+      "catId": 7
+    },
+    {
+      "id": 63,
+      "name": "Áo khoác phao nam The North Face đen",
+      "price": 3900000,
+      "img": "thenorthface_03.jpg",
+      "desc": "Áo khoác nhẹ dễ gấp gọn, giữ ấm tốt, mặc hằng ngày.",
+      "catId": 7
+    },
+    {
+      "id": 64,
+      "name": "Áo phao nam The North Face Nuptse đen",
+      "price": 6900000,
+      "img": "thenorthface_04.jpg",
+      "desc": "Áo phao dáng ngắn, giữ ấm tốt, phong cách đường phố.",
+      "catId": 7
+    },
+    {
+      "id": 65,
+      "name": "Áo khoác nam The North Face đỏ đen",
+      "price": 5400000,
+      "img": "thenorthface_05.jpg",
+      "desc": "Áo khoác có mũ phối đỏ và đen, chống gió và chống nước.",
+      "catId": 7
+    },
+    {
+      "id": 66,
+      "name": "Áo khoác nam The North Face trắng xám",
+      "price": 4900000,
+      "img": "thenorthface_06.jpg",
+      "desc": "Áo khoác có mũ, hai lớp, hợp đi dã ngoại mùa lạnh.",
+      "catId": 7
+    },
+    {
+      "id": 67,
+      "name": "Áo khoác nữ The North Face đen",
+      "price": 3600000,
+      "img": "thenorthface_07.jpg",
+      "desc": "Áo khoác gió nhẹ, chống nước, logo trắng trên vai.",
+      "catId": 7
+    },
+    {
+      "id": 68,
+      "name": "Áo khoác lông nữ The North Face kem",
+      "price": 6200000,
+      "img": "thenorthface_08.jpg",
+      "desc": "Áo khoác lông cừu mềm màu kem, cổ cao giữ ấm.",
+      "catId": 7
+    },
+    {
+      "id": 69,
+      "name": "Ba lô The North Face Base Camp đỏ",
+      "price": 3500000,
+      "img": "thenorthface_09.jpg",
+      "desc": "Ba lô chống nước hình hộp, chữ in lớn, chứa nhiều đồ.",
+      "catId": 7
+    },
+    {
+      "id": 70,
+      "name": "Túi rút The North Face xanh rêu",
+      "price": 890000,
+      "img": "thenorthface_10.jpg",
+      "desc": "Túi nhỏ gọn đựng đồ dã ngoại, vải bền, dễ mang theo.",
+      "catId": 7
+    },
+    {
+      "id": 71,
+      "name": "Giày nam Air Jordan 1 High đỏ đen",
+      "price": 5200000,
+      "img": "jordan_01.jpg",
+      "desc": "Giày cổ cao phối đỏ, trắng và đen, đính hạt lấp lánh.",
+      "catId": 8
+    },
+    {
+      "id": 72,
+      "name": "Giày nữ Air Jordan 1 Mid trắng đen",
+      "price": 3900000,
+      "img": "jordan_02.jpg",
+      "desc": "Giày cổ lửng phối trắng và đen, dễ phối với mọi trang phục.",
+      "catId": 8
+    },
+    {
+      "id": 73,
+      "name": "Giày nam Air Jordan 1 Low đỏ trắng",
+      "price": 3500000,
+      "img": "jordan_03.jpg",
+      "desc": "Bản cổ thấp gọn nhẹ, thân da đỏ, trắng và đen.",
+      "catId": 8
+    },
+    {
+      "id": 74,
+      "name": "Giày nam Air Jordan 4 trắng xám",
+      "price": 5900000,
+      "img": "jordan_04.jpg",
+      "desc": "Giày cổ lửng nhiều lớp, đệm khí ở gót, phối trắng và xám.",
+      "catId": 8
+    },
+    {
+      "id": 75,
+      "name": "Giày Air Jordan 1 High vàng đen",
+      "price": 5400000,
+      "img": "jordan_05.jpg",
+      "desc": "Phối vàng và đen nổi bật, da mềm, nam nữ đều mang được.",
+      "catId": 8
+    },
+    {
+      "id": 76,
+      "name": "Giày nữ Air Jordan 1 Mid trắng đỏ đen",
+      "price": 4100000,
+      "img": "jordan_06.jpg",
+      "desc": "Giày cổ lửng ba màu trắng, đỏ và đen, trẻ trung cá tính.",
+      "catId": 8
+    },
+    {
+      "id": 77,
+      "name": "Giày nam Air Jordan 4 Fire Red",
+      "price": 6200000,
+      "img": "jordan_07.jpg",
+      "desc": "Bản phối trắng đỏ kinh điển, được nhiều người sưu tầm.",
+      "catId": 8
+    },
+    {
+      "id": 78,
+      "name": "Áo bóng rổ nam Chicago Bulls số 23",
+      "price": 2600000,
+      "img": "jordan_08.jpg",
+      "desc": "Áo bóng rổ Chicago Bulls số 23 màu đen viền đỏ.",
+      "catId": 8
+    },
+    {
+      "id": 79,
+      "name": "Quần jogger nữ Jordan xám",
+      "price": 1500000,
+      "img": "jordan_09.jpg",
+      "desc": "Quần nỉ bo ống màu xám, phối đẹp với giày cổ cao.",
+      "catId": 8
+    },
+    {
+      "id": 80,
+      "name": "Áo hoodie nam Jordan xám đậm",
+      "price": 2100000,
+      "img": "jordan_10.jpg",
+      "desc": "Áo nỉ có mũ ôm vừa, vải mềm, hợp tập luyện ngoài trời.",
+      "catId": 8
+    },
+    {
+      "id": 81,
+      "name": "Giày Fila Disruptor trắng",
+      "price": 2400000,
+      "img": "fila_01.jpg",
+      "desc": "Giày đế răng cưa dày, logo ở thân, nam nữ đều mang được.",
+      "catId": 9
+    },
+    {
+      "id": 82,
+      "name": "Giày nữ Fila đế cao trắng",
+      "price": 2300000,
+      "img": "fila_02.jpg",
+      "desc": "Giày trắng đế dày giúp tăng chiều cao, dễ phối đồ.",
+      "catId": 9
+    },
+    {
+      "id": 83,
+      "name": "Bộ đồ thể thao nữ Fila đen đỏ",
+      "price": 1200000,
+      "img": "fila_03.jpg",
+      "desc": "Áo thun và quần dài phối đen đỏ, phong cách năng động.",
+      "catId": 9
+    },
+    {
+      "id": 84,
+      "name": "Áo thun ngắn nữ Fila phối màu",
+      "price": 690000,
+      "img": "fila_04.jpg",
+      "desc": "Áo dáng ngắn phối nhiều màu, trẻ trung, hợp quần lưng cao.",
+      "catId": 9
+    },
+    {
+      "id": 85,
+      "name": "Áo thun chạy bộ nữ Fila tím hồng",
+      "price": 690000,
+      "img": "fila_05.jpg",
+      "desc": "Áo thun ôm nhẹ, vải mau khô, mặc với quần short chạy bộ rất hợp.",
+      "catId": 9
+    },
+    {
+      "id": 86,
+      "name": "Bộ đồ tennis nữ Fila trắng tím",
+      "price": 1150000,
+      "img": "fila_06.jpg",
+      "desc": "Áo không tay và chân váy ngắn, vải nhẹ thoáng mát.",
+      "catId": 9
+    },
+    {
+      "id": 87,
+      "name": "Chân váy dài xếp ly nữ Fila trắng",
+      "price": 890000,
+      "img": "fila_07.jpg",
+      "desc": "Chân váy dài xếp ly mềm mại, lưng cao, phối với áo thun hay áo không tay đều đẹp.",
+      "catId": 9
+    },
+    {
+      "id": 88,
+      "name": "Áo khoác nam Fila đỏ sọc trắng",
+      "price": 1800000,
+      "img": "fila_08.jpg",
+      "desc": "Áo khoác thể thao cổ đứng màu đỏ, sọc trắng trên tay áo.",
+      "catId": 9
+    },
+    {
+      "id": 89,
+      "name": "Áo nỉ nữ Fila xanh da trời",
+      "price": 1250000,
+      "img": "fila_09.jpg",
+      "desc": "Áo nỉ dáng rộng màu xanh da trời, mặc sau giờ tập rất hợp.",
+      "catId": 9
+    },
+    {
+      "id": 90,
+      "name": "Áo nỉ nam Fila xanh đậm",
+      "price": 1150000,
+      "img": "fila_10.jpg",
+      "desc": "Áo nỉ cổ tròn dáng rộng, màu xanh đậm, phối quần short rất trẻ trung.",
+      "catId": 9
+    },
+    {
+      "id": 91,
+      "name": "Áo thun nam Uniqlo cổ tròn trắng",
+      "price": 390000,
+      "img": "uniqlo_01.jpg",
+      "desc": "Áo thun cotton cơ bản, dáng vừa, mặc một mình hay mặc trong đều đẹp.",
+      "catId": 10
+    },
+    {
+      "id": 92,
+      "name": "Áo thun Uniqlo xanh lá",
+      "price": 390000,
+      "img": "uniqlo_02.jpg",
+      "desc": "Áo thun cotton màu xanh lá dịu mắt, nam nữ đều mặc được.",
+      "catId": 10
+    },
+    {
+      "id": 93,
+      "name": "Áo dài tay nữ Uniqlo kẻ sọc",
+      "price": 690000,
+      "img": "uniqlo_03.jpg",
+      "desc": "Áo dài tay kẻ sọc đen trắng, cổ thuyền, vải mềm.",
+      "catId": 10
+    },
+    {
+      "id": 94,
+      "name": "Áo sơ mi không tay nữ Uniqlo trắng",
+      "price": 690000,
+      "img": "uniqlo_04.jpg",
+      "desc": "Áo sơ mi không tay vải mát, lịch sự, hợp đi học và đi làm.",
+      "catId": 10
+    },
+    {
+      "id": 95,
+      "name": "Áo polo nam Uniqlo tím nhạt",
+      "price": 590000,
+      "img": "uniqlo_05.jpg",
+      "desc": "Áo polo vải mềm màu tím nhạt, giữ dáng sau nhiều lần giặt.",
+      "catId": 10
+    },
+    {
+      "id": 96,
+      "name": "Áo phao nữ Uniqlo kem",
+      "price": 1990000,
+      "img": "uniqlo_06.jpg",
+      "desc": "Áo phao cổ cao màu kem, nhẹ mà ấm, dáng rộng thời trang.",
+      "catId": 10
+    },
+    {
+      "id": 97,
+      "name": "Áo phao nam Uniqlo siêu nhẹ đen",
+      "price": 1990000,
+      "img": "uniqlo_07.jpg",
+      "desc": "Áo phao mỏng nhẹ, gấp gọn được, giữ ấm tốt.",
+      "catId": 10
+    },
+    {
+      "id": 98,
+      "name": "Quần jean nữ Uniqlo ống đứng xanh",
+      "price": 999000,
+      "img": "uniqlo_08.jpg",
+      "desc": "Quần jean lưng cao ống đứng, tôn dáng, dễ phối áo.",
+      "catId": 10
+    },
+    {
+      "id": 99,
+      "name": "Quần jean nam Uniqlo xanh đậm",
+      "price": 999000,
+      "img": "uniqlo_09.jpg",
+      "desc": "Quần jean ôm vừa, vải co giãn nhẹ, mặc thoải mái cả ngày.",
+      "catId": 10
+    },
+    {
+      "id": 100,
+      "name": "Áo len nam Uniqlo xanh đậm",
+      "price": 790000,
+      "img": "uniqlo_10.jpg",
+      "desc": "Áo len dày cổ tròn, đường đan nổi, hợp ngày se lạnh.",
+      "catId": 10
+    },
+    {
+      "id": 101,
+      "name": "Đầm dạ hội nữ Zara đỏ",
+      "price": 1799000,
+      "img": "zara_01.jpg",
+      "desc": "Đầm dài đỏ rực, chân váy xòe rộng, hợp dự tiệc.",
+      "catId": 11
+    },
+    {
+      "id": 102,
+      "name": "Bộ vest nam Zara xanh navy",
+      "price": 3999000,
+      "img": "zara_02.jpg",
+      "desc": "Bộ vest dáng ôm màu xanh navy, lịch lãm khi đi làm và dự tiệc.",
+      "catId": 11
+    },
+    {
+      "id": 103,
+      "name": "Áo kiểu nữ Zara trắng thắt nơ",
+      "price": 899000,
+      "img": "zara_03.jpg",
+      "desc": "Áo voan trắng tay dài, thắt nơ đen ở cổ, thanh lịch.",
+      "catId": 11
+    },
+    {
+      "id": 104,
+      "name": "Áo khoác bomber Zara nâu đất",
+      "price": 1799000,
+      "img": "zara_04.jpg",
+      "desc": "Áo khoác bomber mỏng nhẹ, khóa kéo, dễ phối quần jean.",
+      "catId": 11
+    },
+    {
+      "id": 105,
+      "name": "Áo sơ mi nam Zara trắng",
+      "price": 899000,
+      "img": "zara_05.jpg",
+      "desc": "Áo sơ mi trắng dáng ôm, phối dây đeo quần rất lịch lãm.",
+      "catId": 11
+    },
+    {
+      "id": 106,
+      "name": "Quần tây ống rộng nữ Zara đen",
+      "price": 1199000,
+      "img": "zara_06.jpg",
+      "desc": "Quần lưng cao ống rộng, vải rũ, tôn dáng, hợp công sở.",
+      "catId": 11
+    },
+    {
+      "id": 107,
+      "name": "Áo khoác da lộn nam Zara cam đất",
+      "price": 2199000,
+      "img": "zara_07.jpg",
+      "desc": "Áo khoác da lộn dáng ngắn, phối quần jean rất phong cách.",
+      "catId": 11
+    },
+    {
+      "id": 108,
+      "name": "Đầm ôm nữ Zara xám nhạt",
+      "price": 1299000,
+      "img": "zara_08.jpg",
+      "desc": "Đầm ôm dài tới gối, tay ngắn, thanh lịch cho công sở.",
+      "catId": 11
+    },
+    {
+      "id": 109,
+      "name": "Chân váy xòe nữ Zara đen",
+      "price": 799000,
+      "img": "zara_09.jpg",
+      "desc": "Chân váy xếp ly màu đen, lưng cao, phối áo sơ mi kẻ sọc.",
+      "catId": 11
+    },
+    {
+      "id": 110,
+      "name": "Áo kiểu nữ Zara đỏ",
+      "price": 899000,
+      "img": "zara_10.jpg",
+      "desc": "Áo voan đỏ cổ chữ V, tay dài, mềm rũ, hợp đi làm và dự tiệc.",
+      "catId": 11
+    },
+    {
+      "id": 111,
+      "name": "Áo thun H&M in hình mèo",
+      "price": 299000,
+      "img": "handm_01.jpg",
+      "desc": "Áo thun cotton màu kem in hình mèo may mắn màu xanh.",
+      "catId": 12
+    },
+    {
+      "id": 112,
+      "name": "Bộ đồ nỉ nữ H&M xám",
+      "price": 1099000,
+      "img": "handm_02.jpg",
+      "desc": "Bộ áo dài tay và quần suông màu xám, mềm và thoải mái.",
+      "catId": 12
+    },
+    {
+      "id": 113,
+      "name": "Áo thun nam H&M đen",
+      "price": 249000,
+      "img": "handm_03.jpg",
+      "desc": "Áo thun đen cotton giá tốt, in hình tròn nhỏ trước ngực.",
+      "catId": 12
+    },
+    {
+      "id": 114,
+      "name": "Áo len nữ H&M trắng kem",
+      "price": 699000,
+      "img": "handm_04.jpg",
+      "desc": "Áo len dệt gân dáng rộng, mềm và ấm.",
+      "catId": 12
+    },
+    {
+      "id": 115,
+      "name": "Quần short jean nữ H&M xanh nhạt",
+      "price": 499000,
+      "img": "handm_05.jpg",
+      "desc": "Quần short jean lưng cao, rách nhẹ, trẻ trung năng động.",
+      "catId": 12
+    },
+    {
+      "id": 116,
+      "name": "Chân váy hoa nữ H&M kem",
+      "price": 599000,
+      "img": "handm_06.jpg",
+      "desc": "Chân váy dài qua gối họa tiết hoa nhỏ, phối áo len rất nhẹ nhàng.",
+      "catId": 12
+    },
+    {
+      "id": 117,
+      "name": "Áo thun nam H&M hồng tím",
+      "price": 299000,
+      "img": "handm_07.jpg",
+      "desc": "Áo thun dáng vừa màu hồng tím, in chữ nhỏ trước ngực.",
+      "catId": 12
+    },
+    {
+      "id": 118,
+      "name": "Bộ đồ nỉ nữ H&M hồng",
+      "price": 1099000,
+      "img": "handm_08.jpg",
+      "desc": "Bộ áo có mũ và quần ống rộng màu hồng, mềm và thoải mái.",
+      "catId": 12
+    },
+    {
+      "id": 119,
+      "name": "Áo hoodie H&M trắng",
+      "price": 699000,
+      "img": "handm_09.jpg",
+      "desc": "Áo nỉ có mũ màu trắng, túi trước, dễ phối quần jean.",
+      "catId": 12
+    },
+    {
+      "id": 120,
+      "name": "Áo sơ mi nam H&M kẻ ca rô đỏ",
+      "price": 549000,
+      "img": "handm_10.jpg",
+      "desc": "Áo sơ mi tay dài kẻ ca rô đỏ đen, mặc với quần tối màu rất hợp.",
+      "catId": 12
+    }
+  ]
+}

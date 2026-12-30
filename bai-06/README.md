@@ -9,8 +9,9 @@
 | [buoc-18](buoc-18) | Làm xong Bước 18: màn hình giỏ hàng, xóa được từng dòng |
 | [hoan-chinh](hoan-chinh) | Bài làm xong toàn bộ |
 | [du-lieu](du-lieu) | 1 file JSON, 120 hình sản phẩm |
+| [swift](swift) | Code cho iPhone, mở bằng Xcode trên máy Mac |
 
-Mỗi thư mục code là một dự án riêng, mở bằng Android Studio.
+Mỗi thư mục code là một dự án riêng, mở bằng Android Studio. Riêng thư mục `swift` mở bằng Xcode.
 
 Cách tải về và chạy: xem [trang chính](../README.md#tải-code-về-và-chạy).
 
