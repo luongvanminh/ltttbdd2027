@@ -1,0 +1,142 @@
+[
+  {
+    "id": "1",
+    "name": "Giày chạy bộ nam Nike Free đỏ",
+    "price": 131.6,
+    "description": "Giày chạy bộ thân dệt đỏ rực, logo trắng nổi bật, đế mềm uốn theo bàn chân.",
+    "image": "https://ltttbdd2027.luongvanminh2024.workers.dev/hinh/nike_01.jpg"
+  },
+  {
+    "id": "2",
+    "name": "Áo hoodie nữ Nike đen",
+    "price": 67.6,
+    "description": "Áo nỉ có mũ màu đen, logo nhỏ trước ngực, mặc đi tập hay đi chơi đều hợp.",
+    "image": "https://ltttbdd2027.luongvanminh2024.workers.dev/hinh/nike_06.jpg"
+  },
+  {
+    "id": "3",
+    "name": "Giày nam Adidas Forum trắng xanh",
+    "price": 108,
+    "description": "Giày bóng rổ cổ điển, ba sọc xanh dương, có quai dán chắc chân.",
+    "image": "https://ltttbdd2027.luongvanminh2024.workers.dev/hinh/adidas_01.jpg"
+  },
+  {
+    "id": "4",
+    "name": "Áo thun Adidas Originals trắng",
+    "price": 35.6,
+    "description": "Áo thun trắng in logo ba lá lớn trước ngực, nam nữ đều mặc đẹp.",
+    "image": "https://ltttbdd2027.luongvanminh2024.workers.dev/hinh/adidas_06.jpg"
+  },
+  {
+    "id": "5",
+    "name": "Giày nam Puma X-Ray trắng đỏ",
+    "price": 104,
+    "description": "Giày thể thao phối trắng, đỏ và xám, đế dày êm chân.",
+    "image": "https://ltttbdd2027.luongvanminh2024.workers.dev/hinh/puma_01.jpg"
+  },
+  {
+    "id": "6",
+    "name": "Giày nam Puma xanh đen đế vàng chanh",
+    "price": 96,
+    "description": "Giày chạy phối xanh đen và trắng, gót vàng chanh nổi bật.",
+    "image": "https://ltttbdd2027.luongvanminh2024.workers.dev/hinh/puma_06.jpg"
+  },
+  {
+    "id": "7",
+    "name": "Giày nam New Balance 997 xám bạc",
+    "price": 112,
+    "description": "Giày da lộn xám bạc, chữ N lớn hai bên, đế êm mang cả ngày.",
+    "image": "https://ltttbdd2027.luongvanminh2024.workers.dev/hinh/newbalance_01.jpg"
+  },
+  {
+    "id": "8",
+    "name": "Giày chạy bộ nam New Balance trắng vàng",
+    "price": 168,
+    "description": "Giày chạy đường dài, đế dày đàn hồi tốt, phối trắng và vàng.",
+    "image": "https://ltttbdd2027.luongvanminh2024.workers.dev/hinh/newbalance_06.jpg"
+  },
+  {
+    "id": "9",
+    "name": "Giày nam Reebok trắng",
+    "price": 84,
+    "description": "Giày da trắng cổ thấp, đường nét đơn giản, dễ phối đồ.",
+    "image": "https://ltttbdd2027.luongvanminh2024.workers.dev/hinh/reebok_01.jpg"
+  },
+  {
+    "id": "10",
+    "name": "Giày nữ Reebok Zig trắng tím",
+    "price": 128,
+    "description": "Giày đế răng cưa, phối trắng, tím và xanh ngọc cá tính.",
+    "image": "https://ltttbdd2027.luongvanminh2024.workers.dev/hinh/reebok_06.jpg"
+  },
+  {
+    "id": "11",
+    "name": "Giày bóng rổ nam Under Armour xám cam",
+    "price": 140,
+    "description": "Giày bóng rổ đế êm, bám sân tốt, phối xám, đen và cam.",
+    "image": "https://ltttbdd2027.luongvanminh2024.workers.dev/hinh/underarmour_01.jpg"
+  },
+  {
+    "id": "12",
+    "name": "Áo tập không tay nam Under Armour đen",
+    "price": 26,
+    "description": "Áo tập không tay ôm vừa, vải nhẹ co giãn, mau khô.",
+    "image": "https://ltttbdd2027.luongvanminh2024.workers.dev/hinh/underarmour_06.jpg"
+  },
+  {
+    "id": "13",
+    "name": "Áo phao nam The North Face Himalayan đỏ",
+    "price": 316,
+    "description": "Áo phao dày có mũ, chịu lạnh rất tốt, hợp leo núi tuyết.",
+    "image": "https://ltttbdd2027.luongvanminh2024.workers.dev/hinh/thenorthface_01.jpg"
+  },
+  {
+    "id": "14",
+    "name": "Áo khoác nam The North Face trắng xám",
+    "price": 196,
+    "description": "Áo khoác có mũ, hai lớp, hợp đi dã ngoại mùa lạnh.",
+    "image": "https://ltttbdd2027.luongvanminh2024.workers.dev/hinh/thenorthface_06.jpg"
+  },
+  {
+    "id": "15",
+    "name": "Giày nam Air Jordan 1 High đỏ đen",
+    "price": 208,
+    "description": "Giày cổ cao phối đỏ, trắng và đen, đính hạt lấp lánh.",
+    "image": "https://ltttbdd2027.luongvanminh2024.workers.dev/hinh/jordan_01.jpg"
+  },
+  {
+    "id": "16",
+    "name": "Giày nữ Air Jordan 1 Mid trắng đỏ đen",
+    "price": 164,
+    "description": "Giày cổ lửng ba màu trắng, đỏ và đen, trẻ trung cá tính.",
+    "image": "https://ltttbdd2027.luongvanminh2024.workers.dev/hinh/jordan_06.jpg"
+  },
+  {
+    "id": "17",
+    "name": "Giày Fila Disruptor trắng",
+    "price": 96,
+    "description": "Giày đế răng cưa dày, logo ở thân, nam nữ đều mang được.",
+    "image": "https://ltttbdd2027.luongvanminh2024.workers.dev/hinh/fila_01.jpg"
+  },
+  {
+    "id": "18",
+    "name": "Bộ đồ tennis nữ Fila trắng tím",
+    "price": 46,
+    "description": "Áo không tay và chân váy ngắn, vải nhẹ thoáng mát.",
+    "image": "https://ltttbdd2027.luongvanminh2024.workers.dev/hinh/fila_06.jpg"
+  },
+  {
+    "id": "19",
+    "name": "Áo thun nam Uniqlo cổ tròn trắng",
+    "price": 15.6,
+    "description": "Áo thun cotton cơ bản, dáng vừa, mặc một mình hay mặc trong đều đẹp.",
+    "image": "https://ltttbdd2027.luongvanminh2024.workers.dev/hinh/uniqlo_01.jpg"
+  },
+  {
+    "id": "20",
+    "name": "Áo phao nữ Uniqlo kem",
+    "price": 79.6,
+    "description": "Áo phao cổ cao màu kem, nhẹ mà ấm, dáng rộng thời trang.",
+    "image": "https://ltttbdd2027.luongvanminh2024.workers.dev/hinh/uniqlo_06.jpg"
+  }
+]
