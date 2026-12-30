@@ -2,7 +2,7 @@
 
 Khoa CNTT, HUFLIT. Giảng viên: Ths. Lương Văn Minh.
 
-Kho này chứa code mẫu, hình ảnh và dữ liệu của 10 bài thực hành và 3 buổi online. Code được đăng dần sau buổi học.
+Kho này chứa code mẫu, hình ảnh và dữ liệu của 10 bài thực hành và 3 buổi online. Code của tất cả các buổi đã có đủ ở đây.
 
 ## Danh sách bài
 
@@ -80,7 +80,6 @@ Chỉ cần một file thì bấm vào file đó trên GitHub, rồi bấm biể
 | Online 3: không nhận được thông báo | Chạy `wishlist-server` trước, rồi bật công tắc nhận thông báo trong **Cài đặt** của ứng dụng. |
 | Báo thiếu hoặc cần `compileSdk` cao hơn | Vào **Tools**, **SDK Manager** và cài phiên bản Android được nhắc trong thông báo. |
 | Hình không hiện | Xem lại hình đã nằm trong `app/src/main/assets` chưa, tên file có đúng chữ hoa, chữ thường không. |
-| Link mở ra trang chỉ có README | Code của phần đó chưa được đăng. |
 
 ## Nguồn hình
 

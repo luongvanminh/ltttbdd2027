@@ -15,7 +15,7 @@ Trong mỗi thư mục có tối đa hai dự án, mở riêng từng cái:
 - `Wishlist`: ứng dụng Android, mở bằng Android Studio.
 - `wishlist-server`: server viết bằng Ktor, chạy bằng Terminal hoặc mở bằng IntelliJ IDEA. Máy cần có JDK 17 trở lên.
 
-Code là phần Kotlin. Thư mục nào chỉ có file README thì code chưa được đăng, bạn quay lại sau buổi học.
+Code là phần Kotlin.
 
 Cách tải về và chạy: xem [trang chính](../README.md#tải-code-về-và-chạy).
 

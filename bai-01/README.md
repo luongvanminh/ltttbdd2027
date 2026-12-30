@@ -8,7 +8,7 @@
 | [bai-tap-22](bai-tap-22) | Làm xong Bài tập 22: thêm các bài tập 15, 16, 18, 21, 22 làm tiếp trên lớp |
 | [hoan-chinh](hoan-chinh) | Bài làm xong toàn bộ |
 
-Mỗi thư mục code là một dự án riêng, mở bằng Android Studio. Thư mục nào chỉ có file README thì code chưa được đăng, bạn quay lại sau buổi học.
+Mỗi thư mục code là một dự án riêng, mở bằng Android Studio.
 
 Cách tải về và chạy: xem [trang chính](../README.md#tải-code-về-và-chạy).
 

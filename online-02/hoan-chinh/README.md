@@ -2,7 +2,7 @@
 
 Bài làm xong toàn bộ: cửa hàng thể thao ba màn hình với đủ hiệu ứng và cử chỉ.
 
-Nếu ở đây chỉ có file README này thì code chưa được đăng. Nếu đã có thư mục `app` và file `settings.gradle.kts`, hãy tải về rồi mở đúng thư mục `hoan-chinh` bằng Android Studio.
+Tải về rồi mở đúng thư mục `hoan-chinh` bằng Android Studio.
 
 Lời giải phần Bài tập không nằm ở đây, bạn xem trong file hướng dẫn.
 

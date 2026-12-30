@@ -8,7 +8,7 @@
 
 Buổi này luyện Git, nên kho không có các mốc giữa bài. Bạn tự tạo kho của mình, tự commit và tự tạo pull request theo từng bước trong file hướng dẫn. Code ở đây chỉ dùng để so sánh khi code của bạn bị lỗi.
 
-Code trong thư mục này là phần Kotlin. Thư mục nào chỉ có file README thì code chưa được đăng, bạn quay lại sau buổi học.
+Code trong thư mục này là phần Kotlin.
 
 Cách tải về và chạy: xem [trang chính](../README.md#tải-code-về-và-chạy).
 

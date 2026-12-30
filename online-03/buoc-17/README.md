@@ -2,7 +2,7 @@
 
 Làm xong Bước 17: server gửi tin và ứng dụng nhận thông báo đẩy qua WebSocket.
 
-Nếu ở đây chỉ có file README này thì code chưa được đăng. Nếu đã đăng, bên trong có `Wishlist` và `wishlist-server`. Hãy tải về, mở `Wishlist` bằng Android Studio và chạy `wishlist-server` bằng Terminal.
+Bên trong có `Wishlist` và `wishlist-server`. Tải về, mở `Wishlist` bằng Android Studio và chạy `wishlist-server` bằng Terminal.
 
 **Dùng để làm tiếp:** bài của bạn bị lỗi sau Bước 17 thì đưa thư mục này ra chỗ làm bài, chạy thử, rồi làm tiếp từ **Bước 18** trong file hướng dẫn.
 

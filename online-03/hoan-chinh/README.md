@@ -2,7 +2,7 @@
 
 Bài làm xong toàn bộ: nhắc việc mỗi ngày, nhận thông báo đẩy, bản phát hành đã thu gọn, gửi thống kê khi người dùng đồng ý.
 
-Nếu ở đây chỉ có file README này thì code chưa được đăng. Nếu đã đăng, bên trong có `Wishlist` và `wishlist-server`. Hãy tải về, mở `Wishlist` bằng Android Studio và chạy `wishlist-server` bằng Terminal.
+Bên trong có `Wishlist` và `wishlist-server`. Tải về, mở `Wishlist` bằng Android Studio và chạy `wishlist-server` bằng Terminal.
 
 **Trước khi mở `Wishlist`:** đổi tên file `keystore.properties.mau` trong thư mục đó thành `keystore.properties`. Thiếu file này thì Sync báo `keystore.properties (No such file or directory)`. Chưa tạo khóa cũng bấm **Run** được. Muốn build bản phát hành thì tạo khóa ở Bước 21, rồi điền đường dẫn và mật khẩu của bạn như Bước 22.
 
