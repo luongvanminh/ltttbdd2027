@@ -5,10 +5,11 @@
 | Thư mục | Bên trong có gì |
 |---|---|
 | [hoan-chinh](hoan-chinh) | Ứng dụng Wishlist làm xong Bước 33 |
+| [swift](swift) | Code cho iPhone, mở bằng Xcode trên máy Mac |
 
 Buổi này luyện Git, nên kho không có các mốc giữa bài. Bạn tự tạo kho của mình, tự commit và tự tạo pull request theo từng bước trong file hướng dẫn. Code ở đây chỉ dùng để so sánh khi code của bạn bị lỗi.
 
-Code trong thư mục này là phần Kotlin.
+Các file dưới đây là phần Kotlin, phần Swift nằm trong thư mục [swift](swift).
 
 Cách tải về và chạy: xem [trang chính](../README.md#tải-code-về-và-chạy).
 
