@@ -9,13 +9,14 @@
 | [buoc-27](buoc-27) | Làm xong Bước 27: biểu tượng riêng, màn hình khởi động, cấu hình ký và thu gọn bản phát hành |
 | [buoc-30](buoc-30) | Làm xong Bước 30: server nhận sự kiện và có trang thống kê, ứng dụng giống mốc Bước 27 |
 | [hoan-chinh](hoan-chinh) | Bài làm xong toàn bộ, ứng dụng gửi thống kê khi người dùng đồng ý |
+| [swift](swift) | Code cho iPhone, mở bằng Xcode trên máy Mac |
 
 Trong mỗi thư mục có tối đa hai dự án, mở riêng từng cái:
 
 - `Wishlist`: ứng dụng Android, mở bằng Android Studio.
 - `wishlist-server`: server viết bằng Ktor, chạy bằng Terminal hoặc mở bằng IntelliJ IDEA. Máy cần có JDK 17 trở lên.
 
-Code là phần Kotlin.
+Các thư mục trên là phần Kotlin, riêng [swift](swift) là phần Swift.
 
 Cách tải về và chạy: xem [trang chính](../README.md#tải-code-về-và-chạy).
 
