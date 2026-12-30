@@ -9,8 +9,9 @@
 | [buoc-18](buoc-18) | Làm xong Bước 18: bộ màu, kiểu chữ, chế độ sáng và tối |
 | [hoan-chinh](hoan-chinh) | Bài làm xong toàn bộ |
 | [du-lieu](du-lieu) | Ảnh sản phẩm mặc định và hai font Inter |
+| [swift](swift) | Code cho iPhone, mở bằng Xcode trên máy Mac |
 
-Mỗi thư mục code là một dự án riêng, mở bằng Android Studio.
+Mỗi thư mục code là một dự án riêng, mở bằng Android Studio. Riêng thư mục `swift` mở bằng Xcode.
 
 Cách tải về và chạy: xem [trang chính](../README.md#tải-code-về-và-chạy).
 
