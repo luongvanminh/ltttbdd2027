@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">MyShop</string>
+    <string name="home_page">Home page</string>
+    <string name="greeting">Xin chào, %1$s!</string>
+</resources>
