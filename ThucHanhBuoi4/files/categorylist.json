@@ -1,0 +1,64 @@
+{
+  "data": [
+    {
+      "id": 1,
+      "name": "Nike",
+      "img": "nike.png"
+    },
+    {
+      "id": 2,
+      "name": "Adidas",
+      "img": "adidas.png"
+    },
+    {
+      "id": 3,
+      "name": "Puma",
+      "img": "puma.png"
+    },
+    {
+      "id": 4,
+      "name": "New Balance",
+      "img": "newbalance.png"
+    },
+    {
+      "id": 5,
+      "name": "Reebok",
+      "img": "reebok.png"
+    },
+    {
+      "id": 6,
+      "name": "Under Armour",
+      "img": "underarmour.png"
+    },
+    {
+      "id": 7,
+      "name": "The North Face",
+      "img": "thenorthface.png"
+    },
+    {
+      "id": 8,
+      "name": "Jordan",
+      "img": "jordan.png"
+    },
+    {
+      "id": 9,
+      "name": "Fila",
+      "img": "fila.png"
+    },
+    {
+      "id": 10,
+      "name": "Uniqlo",
+      "img": "uniqlo.png"
+    },
+    {
+      "id": 11,
+      "name": "Zara",
+      "img": "zara.png"
+    },
+    {
+      "id": 12,
+      "name": "H&M",
+      "img": "handm.png"
+    }
+  ]
+}
