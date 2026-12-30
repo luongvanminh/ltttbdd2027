@@ -1,0 +1,14 @@
+[
+  {"name": "Nike", "desc": "Thương hiệu thể thao của Mỹ, nổi tiếng với giày chạy bộ, giày bóng rổ và trang phục tập luyện."},
+  {"name": "Adidas", "desc": "Thương hiệu thể thao của Đức, dễ nhận ra nhờ ba sọc trên giày và quần áo."},
+  {"name": "Puma", "desc": "Thương hiệu thể thao của Đức, phong cách trẻ trung, mạnh về giày và đồ tập."},
+  {"name": "New Balance", "desc": "Thương hiệu giày của Mỹ, được biết đến với các mẫu giày chạy và giày phong cách cổ điển."},
+  {"name": "Reebok", "desc": "Thương hiệu thể thao gắn với phòng tập và các mẫu giày cổ điển."},
+  {"name": "Under Armour", "desc": "Thương hiệu của Mỹ, chuyên trang phục tập luyện thoáng mát, mau khô."},
+  {"name": "The North Face", "desc": "Thương hiệu đồ dã ngoại của Mỹ, nổi tiếng với áo khoác và ba lô."},
+  {"name": "Jordan", "desc": "Dòng thời trang và giày bóng rổ mang tên Michael Jordan, thuộc Nike."},
+  {"name": "Fila", "desc": "Thương hiệu ra đời tại Ý, phong cách thể thao cổ điển, hợp với đồ tennis."},
+  {"name": "Uniqlo", "desc": "Thương hiệu thời trang Nhật Bản, trang phục cơ bản, dễ mặc hằng ngày."},
+  {"name": "Zara", "desc": "Thương hiệu thời trang Tây Ban Nha, cập nhật nhanh các xu hướng mới."},
+  {"name": "H&M", "desc": "Thương hiệu thời trang Thụy Điển, mẫu mã đa dạng cho nam và nữ."}
+]
