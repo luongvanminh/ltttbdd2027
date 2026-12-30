@@ -2,7 +2,7 @@
 
 Khoa CNTT, HUFLIT. Giảng viên: Ths. Lương Văn Minh.
 
-Kho này chứa code mẫu, hình ảnh và dữ liệu của 10 bài thực hành và 3 buổi online. Code của tất cả các buổi đã có đủ ở đây.
+Kho này chứa code mẫu, hình ảnh và dữ liệu của 10 bài thực hành và 3 buổi online. Mỗi buổi có code **Kotlin** cho Android và code **Swift** cho iPhone.
 
 ## Danh sách bài
 
@@ -34,8 +34,11 @@ Trong mỗi bài:
 - `hoan-chinh`: dự án đã làm xong.
 - `buoc-09`, `buoc-13`...: dự án chạy được, đã làm xong tới đúng bước đó. Dùng để làm tiếp khi bài của bạn bị lỗi giữa chừng, hoặc để so sánh. Bài 1 chia theo bài tập nên tên là `bai-tap-11`, `bai-tap-22`.
 - `du-lieu`: hình, JSON, SQL hoặc font để đưa vào dự án của bạn.
+- `swift`: code cho iPhone, cũng chia thành `buoc-NN` và `hoan-chinh`. Xem phần [Code Swift cho iPhone](#code-swift-cho-iphone).
 
 ## Tải code về và chạy
+
+Phần này dành cho code Kotlin. File ZIP của cả kho không kèm code Swift, code đó có file ZIP riêng ở phần [Code Swift cho iPhone](#code-swift-cho-iphone).
 
 1. Bấm [tải toàn bộ kho (file ZIP)](https://github.com/luongvanminh/ltttbdd2027/archive/refs/heads/main.zip). Cách khác: ở đầu trang này bấm nút **Code** màu xanh, chọn **Download ZIP**.
 2. Bấm chuột phải vào file vừa tải, chọn **Extract All** và giải nén vào thư mục có đường dẫn ngắn, không dấu, ví dụ `C:\LTDD`. Đừng mở dự án khi còn nằm trong file ZIP.
@@ -47,6 +50,38 @@ Trong mỗi bài:
 Cần Android Studio bản **Quail 4 (2026.1.4)** trở lên. Các mốc trong cùng một bài dùng chung một app, nên hãy gỡ app cũ trên máy ảo trước khi chạy mốc khác.
 
 Code mẫu trong `hoan-chinh` và `buoc-NN` đã có sẵn hình bên trong, không cần lấy thêm từ `du-lieu`.
+
+## Code Swift cho iPhone
+
+Phần này dành cho bạn có máy Mac. Bài nộp vẫn làm bằng Kotlin.
+
+| Buổi | Các mốc trong bài | Tải bản hoàn chỉnh |
+|---|---|---|
+| Bài 1 | [Xem](bai-01/swift) | [ZIP](https://github.com/luongvanminh/ltttbdd2027/archive/refs/tags/swift-bai-01-hoan-chinh.zip) |
+| Bài 2 | [Xem](bai-02/swift) | [ZIP](https://github.com/luongvanminh/ltttbdd2027/archive/refs/tags/swift-bai-02-hoan-chinh.zip) |
+| Bài 3 | [Xem](bai-03/swift) | [ZIP](https://github.com/luongvanminh/ltttbdd2027/archive/refs/tags/swift-bai-03-hoan-chinh.zip) |
+| Bài 4 | [Xem](bai-04/swift) | [ZIP](https://github.com/luongvanminh/ltttbdd2027/archive/refs/tags/swift-bai-04-hoan-chinh.zip) |
+| Bài 5 | [Xem](bai-05/swift) | [ZIP](https://github.com/luongvanminh/ltttbdd2027/archive/refs/tags/swift-bai-05-hoan-chinh.zip) |
+| Bài 6 | [Xem](bai-06/swift) | [ZIP](https://github.com/luongvanminh/ltttbdd2027/archive/refs/tags/swift-bai-06-hoan-chinh.zip) |
+| Bài 7 | [Xem](bai-07/swift) | [ZIP](https://github.com/luongvanminh/ltttbdd2027/archive/refs/tags/swift-bai-07-hoan-chinh.zip) |
+| Bài 8 | [Xem](bai-08/swift) | [ZIP](https://github.com/luongvanminh/ltttbdd2027/archive/refs/tags/swift-bai-08-hoan-chinh.zip) |
+| Bài 9 | [Xem](bai-09/swift) | [ZIP](https://github.com/luongvanminh/ltttbdd2027/archive/refs/tags/swift-bai-09-hoan-chinh.zip) |
+| Bài 10 | [Xem](bai-10/swift) | [ZIP](https://github.com/luongvanminh/ltttbdd2027/archive/refs/tags/swift-bai-10-hoan-chinh.zip) |
+| Online 1 | [Xem](online-01/swift) | [ZIP](https://github.com/luongvanminh/ltttbdd2027/archive/refs/tags/swift-online-01-hoan-chinh.zip) |
+| Online 2 | [Xem](online-02/swift) | [ZIP](https://github.com/luongvanminh/ltttbdd2027/archive/refs/tags/swift-online-02-hoan-chinh.zip) |
+| Online 3 | [Xem](online-03/swift) | [ZIP](https://github.com/luongvanminh/ltttbdd2027/archive/refs/tags/swift-online-03-hoan-chinh.zip) |
+
+1. Bấm **ZIP** ở bảng trên để tải bản hoàn chỉnh. Muốn tải một mốc giữa bài thì bấm **Xem**, rồi bấm **ZIP** ở dòng của mốc đó.
+2. Bấm đúp vào file ZIP để giải nén (Safari có thể đã tự giải nén).
+3. Mở thư mục vừa giải nén, bấm đúp file có đuôi `.xcodeproj`. Riêng Online 3 thì file này nằm trong thư mục `Wishlist`.
+4. Nếu Xcode hỏi thì bấm **Trust and Open**.
+5. Chọn một máy ảo iPhone ở thanh trên rồi bấm **Run** (hoặc `Command + R`).
+
+Cần **Xcode 26** trở lên. Chạy trên iPhone thật thì mở **Signing & Capabilities**, chọn **Team** là Apple Account của bạn và đổi **Bundle Identifier** cho khác.
+
+Các mốc trong cùng một bài dùng chung một app, nên hãy xóa app cũ trên máy ảo trước khi chạy mốc khác, nhất là Bài 7, 8, 9.
+
+Code Swift đã được kiểm tra bằng trình biên dịch Swift trên Linux, chưa được chạy thử trong Xcode. Gặp lỗi khi chạy thì báo cho giảng viên.
 
 ## Đang làm giữa chừng thì bị lỗi: làm tiếp từ mốc gần nhất
 

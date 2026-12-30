@@ -17,3 +17,12 @@ local.properties
 Thumbs.db
 desktop.ini
 .DS_Store
+# File Xcode và Swift tự sinh ra
+xcuserdata/
+DerivedData/
+.build/
+.swiftpm/
+track.db*
+*.p8
+*.p12
+*.mobileprovision

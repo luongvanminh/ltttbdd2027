@@ -6,3 +6,5 @@ gradlew text eol=lf
 *.jpg binary
 *.webp binary
 *.ttf binary
+# Nút tải ZIP của cả kho không kèm code Swift, để file nhẹ. Code Swift có ZIP riêng cho từng mốc.
+/*/swift export-ignore
