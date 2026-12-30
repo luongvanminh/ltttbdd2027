@@ -2,7 +2,7 @@
 
 Khoa CNTT, HUFLIT. Giảng viên: Ths. Lương Văn Minh.
 
-Kho này chứa code mẫu, hình ảnh và dữ liệu của 10 bài thực hành. Code được đăng dần sau buổi học.
+Kho này chứa code mẫu, hình ảnh và dữ liệu của 10 bài thực hành và 3 buổi online. Code được đăng dần sau buổi học.
 
 ## Danh sách bài
 
@@ -18,6 +18,16 @@ Kho này chứa code mẫu, hình ảnh và dữ liệu của 10 bài thực hà
 | [Bài 8](bai-08) | Cơ sở dữ liệu Room | 120 hình sản phẩm, ảnh mặc định, các file SQL |
 | [Bài 9](bai-09) | App bán hàng hoàn chỉnh, giao diện kiểu iOS | 120 hình sản phẩm, 226 hình phụ, ảnh mặc định, các file SQL |
 | [Bài 10](bai-10) | Gọi API | File `products.json` để đưa lên MockAPI, 120 hình dùng thêm nếu thích |
+
+Ba buổi học online:
+
+| Buổi | Nội dung | Hình và dữ liệu |
+|---|---|---|
+| [Online 1](online-01) | Git, GitHub và JSON, ứng dụng Wishlist | Không cần |
+| [Online 2](online-02) | Hiệu ứng chuyển động và cử chỉ | 8 hình sản phẩm và các biểu tượng |
+| [Online 3](online-03) | Thông báo đẩy, phát hành và theo dõi | Không cần |
+
+Online 1 chỉ có `hoan-chinh`, vì buổi này bạn tự tạo kho Git và tự commit từng bước. Trong Online 3, mỗi thư mục có hai dự án riêng: `Wishlist` (ứng dụng) và `wishlist-server` (server), nên hãy mở `online-03\hoan-chinh\Wishlist`, không mở `online-03\hoan-chinh`. Riêng `buoc-07` chưa có server.
 
 Trong mỗi bài:
 
@@ -66,6 +76,8 @@ Chỉ cần một file thì bấm vào file đó trên GitHub, rồi bấm biể
 | Báo Android Gradle plugin không được hỗ trợ | Cập nhật Android Studio lên bản mới nhất. |
 | Bài 7, 8, 9: app dừng ngay khi mở | Trên máy còn app của mốc khác. Gỡ app rồi bấm **Run** lại. |
 | Bài 10: `buoc-15`, `buoc-18` báo lỗi mạng | Thay `xxxxxxxx` trong `Network.kt` bằng mã MockAPI của bạn. |
+| Online 3: báo `keystore.properties (No such file or directory)` | Trong thư mục `Wishlist`, đổi tên file `keystore.properties.mau` thành `keystore.properties` rồi Sync lại. |
+| Online 3: không nhận được thông báo | Chạy `wishlist-server` trước, rồi bật công tắc nhận thông báo trong **Cài đặt** của ứng dụng. |
 | Báo thiếu hoặc cần `compileSdk` cao hơn | Vào **Tools**, **SDK Manager** và cài phiên bản Android được nhắc trong thông báo. |
 | Hình không hiện | Xem lại hình đã nằm trong `app/src/main/assets` chưa, tên file có đúng chữ hoa, chữ thường không. |
 | Link mở ra trang chỉ có README | Code của phần đó chưa được đăng. |
